@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlueWave Marketing | Digital Growth Agency</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+    :root {
+        --primary: #1e40af;
+        --primary-dark: #1e3a8a;
+        --accent: #3b82f6;
+        --accent-light: #60a5fa;
+        --gray-light: #f8fafc;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
+    body {
+        font-family: 'Inter', sans-serif;
+        color: #1e293b;
+    }
+    h1, h2, h3, h4 {
+        font-family: 'Poppins', sans-serif;
+    }
+    .gradient-text {
+        background: linear-gradient(135deg, #1e40af 0%, #3b82f6 50%, #60a5fa 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    .gradient-bg {
+        background: linear-gradient(135deg, #1e40af 0%, #2563eb 50%, #3b82f6 100%);
+    }
+    .card-hover {
+        transition: all 0.3s ease;
+    }
+    .card-hover:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 40px -10px rgba(30, 64, 175, 0.25);
+    }
+    .nav-link {
+        position: relative;
+    }
+    .nav-link::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: -4px;
+        left: 0;
+        background: var(--accent);
+        transition: width 0.3s ease;
+    }
+    .nav-link:hover::after {
+        width: 100%;
+    }
+    @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-12px); }
+    }
+    .float-animation {
+        animation: float 4s ease-in-out infinite;
+    }
+    .glass-effect {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+</style>
+</head>
+<body class="bg-white antialiased">
+
+<!-- Navbar -->
+<header id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 bg-white/80 backdrop-blur-lg border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            <a href="#" class="flex items-center gap-2">
+                <div class="gradient-bg p-2 rounded-lg">
+                    <i data-lucide="trending-up" class="w-6 h-6 text-white"></i>
+                </div>
+                <span class="text-2xl font-bold text-gray-900">BlueWave</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#home" class="nav-link text-gray-700 hover:text-blue-600 font-medium transition">Home</a>
+                <a href="#services" class="nav-link text-gray-700 hover:text-blue-600 font-medium transition">Services</a>
+                <a href="#about" class="nav-link text-gray-700 hover:text-blue-600 font-medium transition">About</a>
+                <a href="#testimonials" class="nav-link text-gray-700 hover:text-blue-600 font-medium transition">Testimonials</a>
+                <a href="#contact" class="gradient-bg text-white px-6 py-2.5 rounded-lg font-semibold hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300">Get Started</a>
+            </nav>
+
+            <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+        <div class="px-4 py-4 space-y-3">
+            <a href="#home" class="block py-2 text-gray-700 hover:text-blue-600 font-medium">Home</a>
+            <a href="#services" class="block py-2 text-gray-700 hover:text-blue-600 font-medium">Services</a>
+            <a href="#about" class="block py-2 text-gray-700 hover:text-blue-600 font-medium">About</a>
+            <a href="#testimonials" class="block py-2 text-gray-700 hover:text-blue-600 font-medium">Testimonials</a>
+            <a href="#contact" class="block gradient-bg text-white text-center px-6 py-2.5 rounded-lg font-semibold">Get Started</a>
+        </div>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-blue-50 via-white to-sky-50 -z-10"></div>
+    <div class="absolute top-20 right-0 w-96 h-96 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -z-10"></div>
+    <div class="absolute bottom-0 left-0 w-96 h-96 bg-sky-200 rounded-full mix-blend-multiply filter blur-3xl opacity-20 -z-10"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 bg-blue-100 text-blue-700 px-4 py-2 rounded-full text-sm font-semibold">
+                    <i data-lucide="zap" class="w-4 h-4"></i>
+                    #1 Rated Marketing Agency 2024
+                </div>
+                <h1 class="text-5xl lg:text-6xl xl:text-7xl font-extrabold leading-tight text-gray-900">
+                    Grow Your Brand With <span class="gradient-text">Data-Driven Marketing</span>
+                </h1>
+                <p class="text-xl text-gray-600 leading-relaxed">
+                    We help ambitious businesses scale with SEO, paid ads, social media, and conversion-optimized campaigns. Get measurable results in 90 days or less.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="gradient-bg text-white px-8 py-4 rounded-xl font-semibold text-lg hover:shadow-xl hover:shadow-blue-500/40 transition-all duration-300 text-center">
+                        Get Free Strategy Call
+                    </a>
+                    <a href="#services" class="bg-white border-2 border-gray-200 text-gray-900 px-8 py-4 rounded-xl font-semibold text-lg hover:border-blue-600 hover:bg-blue-50 transition-all duration-300 text-center">
+                        View Our Services
+                    </a>
+                </div>
+                <div class="flex items-center gap-8 pt-4">
+                    <div>
+                        <div class="text-3xl font-bold text-gray-900">500+</div>
+                        <div class="text-gray-600 text-sm">Clients Served</div>
+                    </div>
+                    <div class="h-12 w-px bg-gray-300"></div>
+                    <div>
+                        <div class="text-3xl font-bold text-gray-900">320%</div>
+                        <div class="text-gray-600 text-sm">Avg. ROI Increase</div>
+                    </div>
+                    <div class="h-12 w-px bg-gray-300"></div>
+                    <div>
+                        <div class="text-3xl font-bold text-gray-900">4.9/5</div>
+                        <div class="text-gray-600 text-sm">Client Rating</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative">
+                <div class="relative float-animation">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop&q=80" 
+                         alt="Marketing Dashboard Analytics" 
+                         class="rounded-2xl shadow-2xl w-full">
+                    <div class="absolute -bottom-6 -left-6 glass-effect p-6 rounded-xl shadow-xl border border-white/20">
+                        <div class="flex items-center gap-4">
+                            <div class="gradient-bg p-3 rounded-lg">
+                                <i data-lucide="arrow-up-right" class="w-6 h-6 text-white"></i>
+                            </div>
+                            <div>
+                                <div class="text-2xl font-bold text-gray-900">+284%</div>
+                                <div class="text-sm text-gray-600">Traffic Growth</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Trusted By Section -->
+<section class="py-12 border-y border-gray-100 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p class="text-center text-gray-500 font-medium mb-8">Trusted by leading brands worldwide</p>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-8 items-center opacity-60">
+            <img src="https://logo.clearbit.com/google.com" alt="Google" class="h-8 mx-auto grayscale hover:grayscale-0 transition">
+            <img src="https://logo.clearbit.com/hubspot.com" alt="HubSpot" class="h-8 mx-auto grayscale hover:grayscale-0 transition">
+            <img src="https://logo.clearbit.com/shopify.com" alt="Shopify" class="h-8 mx-auto grayscale hover:grayscale-0 transition">
+            <img src="https://logo.clearbit.com/slack.com" alt="Slack" class="h-8 mx-auto grayscale hover:grayscale-0 transition">
+            <img src="https://logo.clearbit.com/stripe.com" alt="Stripe" class="h-8 mx-auto grayscale hover:grayscale-0 transition">
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">Our Services</span>
+            <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-4 mb-6">
+                Full-Funnel Marketing Solutions
+            </h2>
+            <p class="text-xl text-gray-600">
+                From awareness to conversion, we build integrated strategies that drive sustainable growth for your business.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- SEO -->
+            <div class="card-hover bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
+                <div class="gradient-bg w-14 h-14 rounded-xl flex items-center justify-center mb-6">
+                    <i data-lucide="search" class="w-7 h-7 text-white"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3">SEO Optimization</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Dominate search results with technical SEO, content optimization, and authoritative link building strategies.
+                </p>
+                <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Keyword Research & Strategy
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        On-Page & Technical SEO
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Local SEO Optimization
+                    </li>
+                </ul>
+            </div>
+
+            <!-- PPC -->
+            <div class="card-hover bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
+                <div class="gradient-bg w-14 h-14 rounded-xl flex items-center justify-center mb-6">
+                    <i data-lucide="mouse-pointer-click" class="w-7 h-7 text-white"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3">PPC Advertising</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Maximize ROI with data-driven Google Ads, Meta Ads, and LinkedIn campaigns managed by certified experts.
+                </p>
+                <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Google & Bing Ads Management
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Social Media Advertising
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Conversion Rate Optimization
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Social Media -->
+            <div class="card-hover bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
+                <div class="gradient-bg w-14 h-14 rounded-xl flex items-center justify-center mb-6">
+                    <i data-lucide="share-2" class="w-7 h-7 text-white"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3">Social Media Marketing</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Build engaged communities and drive sales with strategic content, influencer partnerships, and paid social.
+                </p>
+                <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Content Strategy & Creation
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Community Management
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Influencer Campaigns
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Content Marketing -->
+            <div class="card-hover bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
+                <div class="gradient-bg w-14 h-14 rounded-xl flex items-center justify-center mb-6">
+                    <i data-lucide="pen-tool" class="w-7 h-7 text-white"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3">Content Marketing</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Attract and convert your ideal customers with SEO-optimized blogs, videos, and thought leadership content.
+                </p>
+                <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Blog & Article Writing
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Video Production
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Lead Magnets & Ebooks
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Email Campaigns -->
+            <div class="card-hover bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
+                <div class="gradient-bg w-14 h-14 rounded-xl flex items-center justify-center mb-6">
+                    <i data-lucide="mail" class="w-7 h-7 text-white"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3">Email Campaigns</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Nurture leads and boost retention with automated email sequences, newsletters, and personalized campaigns.
+                </p>
+                <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Marketing Automation
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        List Segmentation
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        A/B Testing
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Analytics -->
+            <div class="card-hover bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
+                <div class="gradient-bg w-14 h-14 rounded-xl flex items-center justify-center mb-6">
+                    <i data-lucide="bar-chart-3" class="w-7 h-7 text-white"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-900 mb-3">Analytics & Reporting</h3>
+                <p class="text-gray-600 mb-4 leading-relaxed">
+                    Make confident decisions with real-time dashboards, custom reports, and actionable insights from your data.
+                </p>
+                <ul class="space-y-2 text-gray-600">
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        GA4 & Tag Manager Setup
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Custom Dashboards
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-blue-600"></i>
+                        Monthly Performance Reviews
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-20 lg:py-28 bg-gradient-to-br from-blue-50 to-sky-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=900&fit=crop&q=80" 
+                     alt="Team collaboration" 
+                     class="rounded-2xl shadow-2xl w-full">
+                <div class="absolute -bottom-8 -right-8 bg-white p-8 rounded-2xl shadow-xl max-w-xs">
+                    <div class="text-5xl font-bold gradient-text mb-2">10+</div>
+                    <div class="text-gray-700 font-semibold">Years of Excellence</div>
+                    <div class="text-gray-500 text-sm mt-2">Delivering results for brands globally</div>
+                </div>
+            </div>
+
+            <div class="space-y-6">
+                <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">About BlueWave</span>
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-900">
+                    Your Growth Partner, Not Just Another Agency
+                </h2>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Founded in 2014, BlueWave Marketing was built on a simple principle: marketing should be measurable, transparent, and drive real business outcomes. We're not interested in vanity metrics.
+                </p>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Our team of 40+ certified strategists, creatives, and analysts work as an extension of your team. We combine cutting-edge technology with proven frameworks to deliver predictable growth for B2B and B2C brands.
+                </p>
+                
+                <div class="grid sm:grid-cols-2 gap-6 pt-6">
+                    <div class="flex gap-4">
+                        <div class="gradient-bg w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="target" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-1">Results-Driven</h4>
+                            <p class="text-gray-600 text-sm">Every campaign tied to revenue</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="gradient-bg w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="shield-check" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-1">Transparent</h4>
+                            <p class="text-gray-600 text-sm">Full access to all accounts</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="gradient-bg w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="rocket" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-1">Agile Process</h4>
+                            <p class="text-gray-600 text-sm">Test, learn, and scale fast</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="gradient-bg w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="users" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-1">Expert Team</h4>
+                            <p class="text-gray-600 text-sm">Google & Meta certified pros</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section id="testimonials" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">Testimonials</span>
+            <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-4 mb-6">
+                Loved by Businesses Worldwide
+            </h2>
+            <p class="text-xl text-gray-600">
+                Don't just take our word for it. Here's what our clients say about working with BlueWave.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
+                <div class="flex gap-1 mb-4">
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                </div>
+                <p class="text-gray-700 mb-6 leading-relaxed">
+                    "BlueWave 3x'd our qualified leads in 4 months through SEO and LinkedIn Ads. Their reporting is incredibly transparent and their team feels like an extension of ours."
+                </p>
+                <div class="flex items-center gap-4">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&q=80" 
+                         alt="Sarah Johnson" 
+                         class="w-12 h-12 rounded-full object-cover">
+                    <div>
+                        <div class="font-bold text-gray-900">Sarah Johnson</div>
+                        <div class="text-sm text-gray-600">CMO, TechScale Inc</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
+                <div class="flex gap-1 mb-4">
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                </div>
+                <p class="text-gray-700 mb-6 leading-relaxed">
+                    "The best agency we've worked with. They reduced our CAC by 60% while scaling ad spend. Their email automation strategy alone added $200k in revenue last quarter."
+                </p>
+                <div class="flex items-center gap-4">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&q=80" 
+                         alt="Michael Chen" 
+                         class="w-12 h-12 rounded-full object-cover">
+                    <div>
+                        <div class="font-bold text-gray-900">Michael Chen</div>
+                        <div class="text-sm text-gray-600">Founder, EcoGoods Co</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
+                <div class="flex gap-1 mb-4">
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                </div>
+                <p class="text-gray-700 mb-6 leading-relaxed">
+                    "From strategy to execution, BlueWave is world-class. We're now ranking #1 for our 15 highest-value keywords and organic traffic is up 420% year over year."
+                </p>
+                <div class="flex items-center gap-4">
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&h=100&fit=crop&q=80" 
+                         alt="Emily Rodriguez" 
+                         class="w-12 h-12 rounded-full object-cover">
+                    <div>
+                        <div class="font-bold text-gray-900">Emily Rodriguez</div>
+                        <div class="text-sm text-gray-600">VP Marketing, FinanceHub</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-20 gradient-bg relative overflow-hidden">
+    <div class="absolute inset-0 bg-grid-white/10"></div>
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+        <h2 class="text-4xl lg:text-5xl font-bold text-white mb-6">
+            Ready to Scale Your Business?
+        </h2>
+        <p class="text-xl text-blue-100 mb-8 leading-relaxed">
+            Book a free 30-minute strategy session with our growth experts. We'll audit your current marketing and show you exactly how to increase leads and revenue.
+        </p>
+        <a href="#contact" class="inline-block bg-white text-blue-600 px-8 py-4 rounded-xl font-semibold text-lg hover:shadow-2xl hover:scale-105 transition-all duration-300">
+            Claim Your Free Audit
+        </a>
+        <p class="text-blue-200 text-sm mt-6">No pitch. No obligation. Just actionable insights.</p>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-20 lg:py-28 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16">
+            <div>
+                <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">Contact Us</span>
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-900 mt-4 mb-6">
+                    Let's Build Something Great Together
+                </h2>
+                <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                    Have a project in mind? Fill out the form and our team will get back to you within 24 hours. We'll discuss your goals and create a custom growth plan.
+                </p>
+
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="gradient-bg w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="mail" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-900">Email Us</div>
+                            <a href="mailto:hello@bluewave.agency" class="text-gray-600 hover:text-blue-600">hello@bluewave.agency</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="gradient-bg w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="phone" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-900">Call Us</div>
+                            <a href="tel:+15551234567" class="text-gray-600 hover:text-blue-600">+1 (555) 123-4567</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="gradient-bg w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="map-pin" class="w-6 h-6 text-white"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-900">Visit Us</div>
+                            <div class="text-gray-600">123 Market Street, San Francisco, CA 94103</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 lg:p-10 rounded-2xl shadow-lg border border-gray-100">
+                <form id="contact-form" class="space-y-6">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-sm font-semibold text-gray-900 mb-2">Full Name *</label>
+                            <input type="text" id="name" name="name" required
+                                   class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition"
+                                   placeholder="John Doe">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-gray-900 mb-2">Email Address *</label>
+                            <input type="email" id="email" name="email" required
+                                   class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition"
+                                   placeholder="john@company.com">
+                        </div>
+                    <div>
+                        <label for="company" class="block text-sm font-semibold text-gray-900 mb-2">Company Name</label>
+                        <input type="text" id="company" name="company"
+                               class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition"
+                               placeholder="Your Company">
+                    </div>
+                    <div>
+                        <label for="service" class="block text-sm font-semibold text-gray-900 mb-2">Service Interested In *</label>
+                        <select id="service" name="service" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition">
+                            <option value="">Select a service</option>
+                            <option value="seo">SEO Optimization</option>
+                            <option value="ppc">PPC Advertising</option>
+                            <option value="social">Social Media Marketing</option>
+                            <option value="content">Content Marketing</option>
+                            <option value="email">Email Campaigns</option>
+                            <option value="analytics">Analytics & Reporting</option>
+                            <option value="full">Full-Service Marketing</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-semibold text-gray-900 mb-2">Tell Us About Your Project *</label>
+                        <textarea id="message" name="message" rows="5" required
+                                  class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition resize-none"
+                                  placeholder="What are your goals? What challenges are you facing?"></textarea>
+                    </div>
+                    <button type="submit" 
+                            class="w-full gradient-bg text-white px-8 py-4 rounded-xl font-semibold text-lg hover:shadow-xl hover:shadow-blue-500/40 transition-all duration-300">
+                        Send Message
+                    </button>
+                    <p id="form-status" class="text-center text-sm hidden"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-300 py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+            <div>
+                <a href="#" class="flex items-center gap-2 mb-6">
+                    <div class="gradient-bg p-2 rounded-lg">
+                        <i data-lucide="trending-up" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-white">BlueWave</span>
+                </a>
+                <p class="text-gray-400 leading-relaxed mb-6">
+                    Data-driven digital marketing agency helping brands scale through SEO, PPC, and social media.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-blue-600 transition">
+                        <i data-lucide="twitter" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-blue-600 transition">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-blue-600 transition">
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-gray-800 rounded-lg flex items-center justify-center hover:bg-blue-600 transition">
+                        <i data-lucide="facebook" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold text-lg mb-4">Services</h4>
+                <ul class="space-y-3">
+                    <li><a href="#services" class="hover:text-blue-400 transition">SEO Optimization</a></li>
+                    <li><a href="#services" class="hover:text-blue-400 transition">PPC Advertising</a></li>
+                    <li><a href="#services" class="hover:text-blue-400 transition">Social Media Marketing</a></li>
+                    <li><a href="#services" class="hover:text-blue-400 transition">Content Marketing</a></li>
+                    <li><a href="#services" class="hover:text-blue-400 transition">Email Campaigns</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold text-lg mb-4">Company</h4>
+                <ul class="space-y-3">
+                    <li><a href="#about" class="hover:text-blue-400 transition">About Us</a></li>
+                    <li><a href="#testimonials" class="hover:text-blue-400 transition">Case Studies</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Blog</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition">Careers</a></li>
+                    <li><a href="#contact" class="hover:text-blue-400 transition">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-bold text-lg mb-4">Newsletter</h4>
+                <p class="text-gray-400 mb-4">Get marketing insights delivered to your inbox weekly.</p>
+                <form id="newsletter-form" class="flex gap-2">
+                    <input type="email" placeholder="Your email" required
+                           class="flex-1 px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 focus:border-blue-500 outline-none text-white">
+                    <button type="submit" class="gradient-bg px-4 py-3 rounded-lg hover:shadow-lg transition">
+                        <i data-lucide="send" class="w-5 h-5"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-gray-500 text-sm">© 2024 BlueWave Marketing. All rights reserved.</p>
+            <div class="flex gap-6 text-sm">
+                <a href="#" class="text-gray-500 hover:text-blue-400 transition">Privacy Policy</a>
+                <a href="#" class="text-gray-500 hover:text-blue-400 transition">Terms of Service</a>
+                <a href="#" class="text-gray-500 hover:text-blue-400 transition">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+        const icon = mobileMenuBtn.querySelector('i');
+        if (mobileMenu.classList.contains('hidden')) {
+            icon.setAttribute('data-lucide', 'menu');
+        } else {
+            icon.setAttribute('data-lucide', 'x');
+        }
+        lucide.createIcons();
+    });
+
+    // Close mobile menu when clicking links
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+        link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenuBtn.querySelector('i').setAttribute('data-lucide', 'menu');
+            lucide.createIcons();
+        });
+    });
+
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            navbar.classList.add('shadow-md');
+        } else {
+            navbar.classList.remove('shadow-md');
+        }
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                const offset = 80;
+                const targetPosition = target.offsetTop - offset;
+                window.scrollTo({
+                    top: targetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
+    // Contact form handling
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+    
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        formStatus.classList.remove('hidden', 'text-red-600', 'text-green-600');
+        formStatus.classList.add('text-blue-600');
+        formStatus.textContent = 'Sending your message...';
+        
+        setTimeout(() => {
+            formStatus.classList.remove('text-blue-600');
+            formStatus.classList.add('text-green-600');
+            formStatus.textContent = 'Thank you! We\'ll get back to you within 24 hours.';
+            contactForm.reset();
+            setTimeout(() => {
+                formStatus.classList.add('hidden');
+            }, 5000);
+        }, 1500);
+    });
+
+    // Newsletter form handling
+    const newsletterForm = document.getElementById('newsletter-form');
+    newsletterForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        alert('Thanks for subscribing! Check your email for confirmation.');
+        newsletterForm.reset();
+    });
+
+    // Intersection Observer for fade-in animations
+    const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.card-hover').forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+    });
+</script>
+
+<script>(function(){document.addEventListener("click",function(e){var a=e.target.closest("[data-product-id]");if(!a)return;e.preventDefault();var pid=a.getAttribute("data-product-id");if(pid)parent.postMessage({type:"ecto-artifact-link-click",productId:pid},"*")})})();</script>
+</body>
+</html>

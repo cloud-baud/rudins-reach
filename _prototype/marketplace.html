@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Center | Rudins Reach</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon">▲</span>
+                    <span class="logo-text">Rudins Reach</span>
+                </div>
+                <button class="mobile-close-btn" id="mobile-close-btn">&times;</button>
+            </div>
+
+            <nav class="sidebar-nav">
+                <div class="nav-section">
+                    <h3 class="nav-label">Platform</h3>
+                    <a href="index.html" class="nav-item">
+                        <span class="icon">📊</span>
+                        Dashboard
+                    </a>
+                    <a href="#" class="nav-item active">
+                        <span class="icon">🧩</span>
+                        App Center
+                    </a>
+                    <a href="#" class="nav-item">
+                        <span class="icon">🚀</span>
+                        Campaigns
+                    </a>
+                    <a href="#" class="nav-item">
+                        <span class="icon">🤖</span>
+                        AI Insights
+                    </a>
+                </div>
+
+                <div class="nav-section">
+                    <h3 class="nav-label">Services</h3>
+                    <a href="#" class="nav-item">
+                        <span class="icon">🔍</span>
+                        SEO Mastery
+                    </a>
+                    <a href="#" class="nav-item">
+                        <span class="icon">✍️</span>
+                        Content
+                    </a>
+                    <a href="#" class="nav-item">
+                        <span class="icon">📈</span>
+                        Analytics
+                    </a>
+                </div>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">JM</div>
+                    <div class="user-info">
+                        <span class="name">Jishnu M.</span>
+                        <span class="role">Admin</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-bar">
+                <button class="menu-toggle" id="menu-toggle">☰</button>
+                <div class="breadcrumbs">
+                    <span>Home</span> / <span class="current">App Center</span>
+                </div>
+                <div class="top-actions">
+                    <button class="btn btn-secondary">My Apps</button>
+                    <button class="btn btn-primary">Submit App</button>
+                </div>
+            </header>
+
+            <div class="content-scrollable">
+                <section class="marketplace-hero">
+                    <h1 class="marketplace-title">Find the best solution for your marketing task</h1>
+
+                    <div class="marketplace-search">
+                        <input type="text" placeholder="Enter your task, website, or keyword" class="search-input">
+                        <button class="search-btn">🔍</button>
+                    </div>
+
+                    <div class="marketplace-tags-wrapper">
+                        <div class="tags-list">
+                            <button class="tag active">Store</button>
+                            <button class="tag">SEO</button>
+                            <button class="tag">Social Media</button>
+                            <button class="tag">Content</button>
+                            <button class="tag">Advertising</button>
+                            <button class="tag">AI Apps</button>
+                            <button class="tag">Competitors</button>
+                            <button class="tag">SMB</button>
+                            <button class="tag">Mobile</button>
+                            <button class="tag">Workflows</button>
+                            <button class="tag">Ecommerce</button>
+                            <button class="tag">Brand</button>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="marketplace-section">
+                    <div class="section-header-row">
+                        <h2 class="section-title">Most Popular</h2>
+                        <a href="#" class="view-all-link">See all →</a>
+                    </div>
+
+                    <div class="app-grid">
+                        <!-- Card 1 -->
+                        <div class="app-card">
+                            <div class="app-header">
+                                <div class="app-icon" style="background-color: #3b82f6;">📞</div>
+                                <div class="app-meta">
+                                    <h3 class="app-name">CallRail</h3>
+                                    <span class="app-badge">Analytics</span>
+                                </div>
+                            </div>
+                            <p class="app-desc">Track calls and capture leads with AI to optimize your marketing budget
+                                smarter.</p>
+                            <div class="app-footer">
+                                <span class="app-trial">Free trial</span>
+                                <span class="app-price">$125/mo</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="app-card">
+                            <div class="app-header">
+                                <div class="app-icon" style="background-color: #6366f1;">📉</div>
+                                <div class="app-meta">
+                                    <h3 class="app-name">SERP Gap Analyzer</h3>
+                                    <span class="app-badge">SEO</span>
+                                </div>
+                            </div>
+                            <p class="app-desc">Find SERP opportunities. See where your brand stands in AI Search.</p>
+                            <div class="app-footer">
+                                <span class="app-trial">Free trial</span>
+                                <span class="app-price">$99/mo</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="app-card">
+                            <div class="app-header">
+                                <div class="app-icon" style="background-color: #f97316;">🎯</div>
+                                <div class="app-meta">
+                                    <h3 class="app-name">AdClarity</h3>
+                                    <span class="app-badge">Advertising</span>
+                                </div>
+                            </div>
+                            <p class="app-desc">Unwrap competitors' digital ads, ad spend and impressions.</p>
+                            <div class="app-footer">
+                                <span class="app-trial">Free trial</span>
+                                <span class="app-price">$349/mo</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="app-card">
+                            <div class="app-header">
+                                <div class="app-icon" style="background-color: #a855f7;">📢</div>
+                                <div class="app-meta">
+                                    <h3 class="app-name">Influencer Analytics</h3>
+                                    <span class="app-badge">Social Interest</span>
+                                </div>
+                            </div>
+                            <p class="app-desc">Improve your influencer marketing campaign's performance. From discovery
+                                to clicks.</p>
+                            <div class="app-footer">
+                                <span class="app-trial">Free trial</span>
+                                <span class="app-price">$249/mo</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="app-card">
+                            <div class="app-header">
+                                <div class="app-icon" style="background-color: #14b8a6;">💥</div>
+                                <div class="app-meta">
+                                    <h3 class="app-name">Exploding Topics</h3>
+                                    <span class="app-badge">Trends</span>
+                                </div>
+                            </div>
+                            <p class="app-desc">Discover trending topics before they take off.</p>
+                            <div class="app-footer">
+                                <span class="app-trial">Free trial</span>
+                                <span class="app-price">$99/mo</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 6 -->
+                        <div class="app-card">
+                            <div class="app-header">
+                                <div class="app-icon" style="background-color: #ec4899;">🎨</div>
+                                <div class="app-meta">
+                                    <h3 class="app-name">AdCreative.ai</h3>
+                                    <span class="app-badge">GenAI</span>
+                                </div>
+                            </div>
+                            <p class="app-desc">Generate ad creatives, ad copy and product photoshoots with AI to
+                                outperform competitors.</p>
+                            <div class="app-footer">
+                                <span class="app-trial">Free trial</span>
+                                <span class="app-price">$109/mo</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="marketplace-section" style="margin-top: 3rem;">
+                    <div class="section-header-row">
+                        <h2 class="section-title">New Apps</h2>
+                    </div>
+                    <div class="app-grid">
+                        <!-- Card 7 -->
+                        <div class="app-card">
+                            <div class="app-header">
+                                <div class="app-icon" style="background-color: #10b981;">🤖</div>
+                                <div class="app-meta">
+                                    <h3 class="app-name">AI Marketing Agent</h3>
+                                    <span class="app-badge">Agentic</span>
+                                </div>
+                            </div>
+                            <p class="app-desc">Build campaigns with AI agents that think like your top strategist -
+                                only faster.</p>
+                            <div class="app-footer">
+                                <span class="app-trial">Free trial</span>
+                                <span class="app-price">$49/mo</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
