@@ -28,7 +28,7 @@ const Portal = () => {
                     <a href="#features" className="nav-link">Features</a>
                     <a href="#" className="nav-link">Pricing</a>
                     <a href="#" className="nav-link">Enterprise</a>
-                    <a href="/dashboard" className="btn btn-secondary btn-sm" style={{ background: 'transparent', borderColor: 'rgba(255,255,255,0.3)', color: 'white' }}>Log In</a>
+                    <a href="/dashboard" className="btn btn-secondary btn-sm" style={{ background: 'transparent', borderColor: 'rgba(255,255,255,0.3)', color: 'white' }}>Sign in</a>
                     <Link to="/dashboard" className="btn btn-lg" style={{ background: '#FF642D', color: 'white', fontWeight: 700, border: 'none', padding: '10px 24px', fontSize: '0.9rem' }}>Try It Free →</Link>
                 </div>
             </header>

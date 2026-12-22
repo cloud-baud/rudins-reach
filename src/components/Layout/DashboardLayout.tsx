@@ -1,7 +1,8 @@
 import React, { useState } from 'react'
 import Sidebar from './Sidebar'
-import { Menu, X, Search, Bell, HelpCircle, ChevronDown, Plus } from 'lucide-react'
-import { Link } from 'react-router-dom'
+import { Menu, X, Search, Bell, HelpCircle, ChevronDown, Plus, Home, BarChart3, Sparkles } from 'lucide-react'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
+import { MobileBottomActionBar, resolveDefaultBotName } from 'synolic.core/blueprints'
 
 interface DashboardLayoutProps {
     SidebarComponent?: React.ComponentType;
@@ -28,6 +29,8 @@ const TopNav = () => (
 
 const DashboardLayout = ({ SidebarComponent, children }: DashboardLayoutProps) => {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+    const location = useLocation();
+    const navigate = useNavigate();
 
     return (
         <div className={`app-container ${isMobileMenuOpen ? 'sidebar-open' : ''}`}>
@@ -42,7 +45,7 @@ const DashboardLayout = ({ SidebarComponent, children }: DashboardLayoutProps) =
             <Sidebar />
             {SidebarComponent && <SidebarComponent />}
 
-            <main className="main-content">
+            <main className="main-content pb-16 lg:pb-0">
                 <TopNav />
 
                 {/* Overlay for mobile when menu is open */}
@@ -64,6 +67,32 @@ const DashboardLayout = ({ SidebarComponent, children }: DashboardLayoutProps) =
                 )}
                 {children}
             </main>
+
+            <MobileBottomActionBar
+                items={[
+                    { id: 'home', label: 'Home', href: '/', icon: Home },
+                    { id: 'analytics', label: 'SEO', href: '/seo', icon: BarChart3 },
+                    {
+                        id: 'bot',
+                        label: resolveDefaultBotName('rudins-reach'),
+                        icon: Sparkles,
+                        isPrimary: true,
+                        isBot: true,
+                        onClick: () => {
+                            if (typeof window !== 'undefined') {
+                                window.dispatchEvent(new CustomEvent('synolic:toggle_bot_pane'));
+                            }
+                        },
+                    },
+                    { id: 'campaigns', label: 'Campaigns', href: '/campaigns', icon: Search },
+                    { id: 'more', label: 'More', icon: Menu, isMore: true, onClick: () => setIsMobileMenuOpen((v) => !v) },
+                ]}
+                activePath={location.pathname}
+                onNavigate={(href) => navigate(href)}
+                onOpenMore={() => setIsMobileMenuOpen((v) => !v)}
+                breakpoint="lg"
+                ariaLabel="Rudins Reach mobile navigation"
+            />
         </div>
     )
 }

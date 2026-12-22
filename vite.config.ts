@@ -9,12 +9,17 @@ export default defineConfig({
     port: 1105,
     strictPort: true,
     host: true,
-    open: false
+    open: false,
+    fs: {
+      allow: [__dirname, path.resolve(__dirname, '../Synolic.Core')]
+    }
   },
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
-      '@synolic/base-shell': path.resolve(__dirname, '../Synolic.Core/packages/base-shell/src/BaseShell.jsx')
+      '@synolic/base-shell': path.resolve(__dirname, '../Synolic.Core/packages/base-shell/src/BaseShell.jsx'),
+      'synolic.core/blueprints': path.resolve(__dirname, '../Synolic.Core/lib/blueprints.ts'),
+      'synolic.core/shell': path.resolve(__dirname, '../Synolic.Core/lib/shell.ts')
     }
   },
   build: {
