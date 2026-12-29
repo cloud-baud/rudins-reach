@@ -1,5 +1,6 @@
 import React from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import { BrandLogo } from 'synolic.core/theme'
 import {
     Home,
     Search,
@@ -37,11 +38,11 @@ const Sidebar = () => {
             overflowY: 'auto',
         }}>
             {/* Logo */}
-            <Link to="/dashboard" style={{
+            <Link to="/dashboard" aria-label="Rudins Reach home" style={{
                 width: '40px',
                 height: '40px',
                 borderRadius: '8px',
-                background: 'linear-gradient(135deg, #FF642D, #FF8A5C)',
+                background: 'var(--brand-logo-tile)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -49,7 +50,7 @@ const Sidebar = () => {
                 flexShrink: 0,
                 textDecoration: 'none'
             }}>
-                <span style={{ color: 'white', fontWeight: 800, fontSize: '1.1rem' }}>R</span>
+                <BrandLogo className="object-contain" sizePx={32} />
             </Link>
 
             {/* Divider */}
@@ -110,7 +111,7 @@ const NavItem = ({ icon, label, to, active }: NavItemProps) => {
             }}
         >
             <div style={{
-                color: active ? '#6366F1' : '#6B7280',
+                color: active ? 'var(--brand-indigo)' : 'var(--text-secondary)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -121,7 +122,7 @@ const NavItem = ({ icon, label, to, active }: NavItemProps) => {
             <span style={{
                 fontSize: '0.6rem',
                 fontWeight: active ? 600 : 500,
-                color: active ? '#6366F1' : '#6B7280',
+                color: active ? 'var(--brand-indigo)' : 'var(--text-secondary)',
                 lineHeight: 1,
             }}>
                 {label}

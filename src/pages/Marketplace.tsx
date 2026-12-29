@@ -148,8 +148,8 @@ const Marketplace = () => {
                                         padding: '0.5rem 1rem',
                                         borderRadius: '20px',
                                         border: '1px solid rgba(255,255,255,0.1)',
-                                        background: (currentCategory === cat) || (cat === 'All' && !category) ? '#6366f1' : 'rgba(255,255,255,0.05)',
-                                        color: 'white',
+                                        background: (currentCategory === cat) || (cat === 'All' && !category) ? 'var(--brand-indigo)' : 'rgba(255,255,255,0.05)',
+                                        color: (currentCategory === cat) || (cat === 'All' && !category) ? 'var(--brand-indigo-fg)' : 'white',
                                         cursor: 'pointer',
                                         fontSize: '0.9rem'
                                     }}
@@ -164,11 +164,11 @@ const Marketplace = () => {
                 <section className="marketplace-section">
                     <div className="section-header-row" style={{ marginBottom: '1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                         <h2 className="section-title" style={{ fontSize: '1.5rem', fontWeight: 600 }}>{currentCategory === 'All' ? 'Popular Apps' : currentCategory}</h2>
-                        <a href="#" style={{ color: '#6366f1', fontSize: '0.9rem', textDecoration: 'none' }}>View All</a>
+                        <a href="#" style={{ color: 'var(--brand-indigo)', fontSize: '0.9rem', textDecoration: 'none' }}>View All</a>
                     </div>
 
                     {loading ? (
-                        <div style={{ color: '#6b7280', padding: '2rem', textAlign: 'center' }}>Loading apps...</div>
+                        <div style={{ color: 'var(--text-secondary)', padding: '2rem', textAlign: 'center' }}>Loading apps...</div>
                     ) : (
                         <div className="app-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))', gap: '1.5rem' }}>
                             {filteredApps.map(app => (
@@ -193,7 +193,7 @@ const Marketplace = () => {
                                                 width: '48px', height: '48px', borderRadius: '12px',
                                                 backgroundColor: '#fff',
                                                 overflow: 'hidden',
-                                                border: '1px solid #eee'
+                                                border: '1px solid var(--border-light)'
                                             }}>
                                                 <img src={app.icon_url} alt={app.name} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
                                             </div>
@@ -211,12 +211,12 @@ const Marketplace = () => {
 
                                         <div className="app-meta">
                                             <h3 className="app-name" style={{ fontSize: '1.1rem', fontWeight: 600, marginBottom: '0.25rem' }}>{app.name}</h3>
-                                            <span className="app-badge" style={{ fontSize: '0.75rem', padding: '0.2rem 0.5rem', borderRadius: '4px', background: 'rgba(99, 102, 241, 0.1)', color: '#6366f1' }}>{app.category}</span>
+                                            <span className="app-badge" style={{ fontSize: '0.75rem', padding: '0.2rem 0.5rem', borderRadius: '4px', background: 'rgba(99, 102, 241, 0.1)', color: 'var(--brand-indigo)' }}>{app.category}</span>
                                         </div>
                                     </div>
-                                    <p className="app-desc" style={{ fontSize: '0.9rem', color: '#6b7280', flex: 1, marginBottom: '1.5rem', lineHeight: '1.5' }}>{app.description}</p>
-                                    <div className="app-footer" style={{ borderTop: '1px solid #f3f4f6', paddingTop: '1rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '0.85rem' }}>
-                                        <span className="app-trial" style={{ color: '#059669', fontWeight: 500 }}>{app.trial_text}</span>
+                                    <p className="app-desc" style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', flex: 1, marginBottom: '1.5rem', lineHeight: '1.5' }}>{app.description}</p>
+                                    <div className="app-footer" style={{ borderTop: '1px solid var(--bg-input)', paddingTop: '1rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '0.85rem' }}>
+                                        <span className="app-trial" style={{ color: 'var(--color-success)', fontWeight: 500 }}>{app.trial_text}</span>
                                         <span className="app-price" style={{ fontWeight: 600 }}>{app.price_text}</span>
                                     </div>
                                 </div>

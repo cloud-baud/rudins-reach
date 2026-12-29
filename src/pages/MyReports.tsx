@@ -24,10 +24,10 @@ const MyReports = () => {
             </div>
 
             <div className="content-scrollable">
-                <div className="dashboard-header" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '2rem' }}>
+                <div className="dashboard-header" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', marginBottom: '2rem' }}>
                     <div>
-                        <h1 style={{ fontSize: '1.8rem', fontWeight: '700', color: '#1f2937' }}>My Reports</h1>
-                        <p style={{ color: '#6b7280', marginTop: '0.25rem' }}>Create, manage, and schedule your PDF reports.</p>
+                        <h1 style={{ fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-primary)' }}>My Reports</h1>
+                        <p style={{ color: 'var(--text-secondary)', marginTop: '0.25rem' }}>Create, manage, and schedule your PDF reports.</p>
                     </div>
                     <button className="btn btn-primary" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                         <Plus size={18} />
@@ -36,26 +36,26 @@ const MyReports = () => {
                 </div>
 
                 {/* Controls & Filters */}
-                <div className="controls-bar glass-card" style={{ padding: '1rem', marginBottom: '1.5rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                    <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
+                <div className="controls-bar glass-card" style={{ padding: '1rem', marginBottom: '1.5rem', display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', alignItems: 'center' }}>
                         <div className="search-box" style={{ position: 'relative' }}>
-                            <Search size={16} style={{ position: 'absolute', left: '10px', top: '50%', transform: 'translateY(-50%)', color: '#9ca3af' }} />
+                            <Search size={16} style={{ position: 'absolute', left: '10px', top: '50%', transform: 'translateY(-50%)', color: 'var(--text-tertiary)' }} />
                             <input
                                 type="text"
                                 placeholder="Search reports..."
                                 style={{
                                     padding: '0.5rem 0.5rem 0.5rem 2rem',
                                     borderRadius: '6px',
-                                    border: '1px solid #e5e7eb',
+                                    border: '1px solid var(--border-light)',
                                     fontSize: '0.9rem',
                                     width: '240px'
                                 }}
                             />
                         </div>
                         <div className="filter-tabs" style={{ display: 'flex', gap: '0.5rem' }}>
-                            <button className="btn-tab active" style={{ padding: '0.4rem 1rem', borderRadius: '6px', border: 'none', background: '#e0e7ff', color: '#6366f1', fontWeight: '500' }}>All</button>
-                            <button className="btn-tab" style={{ padding: '0.4rem 1rem', borderRadius: '6px', border: 'none', background: 'transparent', color: '#6b7280' }}>Favorites</button>
-                            <button className="btn-tab" style={{ padding: '0.4rem 1rem', borderRadius: '6px', border: 'none', background: 'transparent', color: '#6b7280' }}>Scheduled</button>
+                            <button className="btn-tab active" style={{ padding: '0.4rem 1rem', borderRadius: '6px', border: 'none', background: 'var(--brand-indigo-soft)', color: 'var(--brand-indigo)', fontWeight: '500' }}>All</button>
+                            <button className="btn-tab" style={{ padding: '0.4rem 1rem', borderRadius: '6px', border: 'none', background: 'transparent', color: 'var(--text-secondary)' }}>Favorites</button>
+                            <button className="btn-tab" style={{ padding: '0.4rem 1rem', borderRadius: '6px', border: 'none', background: 'transparent', color: 'var(--text-secondary)' }}>Scheduled</button>
                         </div>
                     </div>
                     <div style={{ display: 'flex', gap: '0.5rem' }}>
@@ -68,7 +68,7 @@ const MyReports = () => {
 
                     {/* Create New Card */}
                     <div className="report-card create-card" style={{
-                        border: '2px dashed #e5e7eb',
+                        border: '2px dashed var(--border-light)',
                         borderRadius: '12px',
                         display: 'flex',
                         flexDirection: 'column',
@@ -76,17 +76,17 @@ const MyReports = () => {
                         justifyContent: 'center',
                         height: '240px',
                         cursor: 'pointer',
-                        backgroundColor: '#f9fafb',
+                        backgroundColor: 'var(--bg-card-hover)',
                         transition: 'all 0.2s ease'
                     }}
-                        onMouseEnter={(e) => { e.currentTarget.style.borderColor = '#6366f1'; e.currentTarget.style.backgroundColor = '#f5f3ff' }}
-                        onMouseLeave={(e) => { e.currentTarget.style.borderColor = '#e5e7eb'; e.currentTarget.style.backgroundColor = '#f9fafb' }}
+                        onMouseEnter={(e) => { e.currentTarget.style.borderColor = 'var(--brand-indigo)'; e.currentTarget.style.backgroundColor = 'var(--brand-indigo-soft)' }}
+                        onMouseLeave={(e) => { e.currentTarget.style.borderColor = 'var(--border-light)'; e.currentTarget.style.backgroundColor = 'var(--bg-card-hover)' }}
                     >
-                        <div style={{ width: '48px', height: '48px', borderRadius: '50%', background: '#e0e7ff', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem', color: '#6366f1' }}>
+                        <div style={{ width: '48px', height: '48px', borderRadius: '50%', background: 'var(--brand-indigo-soft)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem', color: 'var(--brand-indigo)' }}>
                             <Plus size={24} />
                         </div>
-                        <span style={{ fontWeight: '600', color: '#4b5563' }}>Create New Report</span>
-                        <span style={{ fontSize: '0.8rem', color: '#9ca3af', marginTop: '0.25rem' }}>Start from scratch or template</span>
+                        <span style={{ fontWeight: '600', color: 'var(--text-secondary)' }}>Create New Report</span>
+                        <span style={{ fontSize: '0.8rem', color: 'var(--text-tertiary)', marginTop: '0.25rem' }}>Start from scratch or template</span>
                     </div>
 
                     {/* Report Cards */}
@@ -98,36 +98,36 @@ const MyReports = () => {
                             height: '240px',
                             position: 'relative'
                         }}>
-                            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '1rem' }}>
+                            <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '1rem' }}>
                                 <div className="icon-wrapper" style={{
                                     width: '40px',
                                     height: '40px',
                                     borderRadius: '8px',
-                                    background: report.type === 'SEO' ? '#dbeafe' : report.type === 'Social' ? '#fce7f3' : '#f3f4f6',
-                                    color: report.type === 'SEO' ? '#2563eb' : report.type === 'Social' ? '#db2777' : '#4b5563',
+                                    background: report.type === 'SEO' ? 'var(--color-info-bg)' : report.type === 'Social' ? 'var(--chart-pink-soft)' : 'var(--bg-input)',
+                                    color: report.type === 'SEO' ? 'var(--chart-blue)' : report.type === 'Social' ? 'var(--chart-pink)' : 'var(--text-secondary)',
                                     display: 'flex',
                                     alignItems: 'center',
                                     justifyContent: 'center'
                                 }}>
                                     <FileText size={20} />
                                 </div>
-                                <button className="btn-icon" style={{ background: 'transparent', border: 'none', color: '#9ca3af', cursor: 'pointer' }}>
+                                <button className="btn-icon" style={{ background: 'transparent', border: 'none', color: 'var(--text-tertiary)', cursor: 'pointer' }}>
                                     <MoreVertical size={16} />
                                 </button>
                             </div>
 
-                            <h3 style={{ fontSize: '1.1rem', fontWeight: '600', color: '#1f2937', marginBottom: '0.5rem', lineHeight: '1.3' }}>{report.title}</h3>
+                            <h3 style={{ fontSize: '1.1rem', fontWeight: '600', color: 'var(--text-primary)', marginBottom: '0.5rem', lineHeight: '1.3' }}>{report.title}</h3>
 
                             <div style={{ display: 'flex', gap: '0.5rem', marginBottom: 'auto' }}>
-                                <span style={{ fontSize: '0.75rem', padding: '2px 8px', borderRadius: '12px', background: '#f3f4f6', color: '#6b7280' }}>{report.type}</span>
+                                <span style={{ fontSize: '0.75rem', padding: '2px 8px', borderRadius: '12px', background: 'var(--bg-input)', color: 'var(--text-secondary)' }}>{report.type}</span>
                                 {report.status === 'Scheduled' && (
-                                    <span style={{ fontSize: '0.75rem', padding: '2px 8px', borderRadius: '12px', background: '#ecfdf5', color: '#059669', display: 'flex', alignItems: 'center', gap: '4px' }}>
+                                    <span style={{ fontSize: '0.75rem', padding: '2px 8px', borderRadius: '12px', background: 'var(--color-success-bg)', color: 'var(--color-success)', display: 'flex', alignItems: 'center', gap: '4px' }}>
                                         <Calendar size={10} /> Scheduled
                                     </span>
                                 )}
                             </div>
 
-                            <div style={{ borderTop: '1px solid #f3f4f6', paddingTop: '1rem', marginTop: '1rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '0.85rem', color: '#6b7280' }}>
+                            <div style={{ borderTop: '1px solid var(--bg-input)', paddingTop: '1rem', marginTop: '1rem', display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
                                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                                     <Clock size={14} />
                                     <span>{report.date}</span>

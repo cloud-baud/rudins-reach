@@ -92,13 +92,13 @@ const ToolPage = () => {
                                 width: '56px',
                                 height: '56px',
                                 borderRadius: '50%',
-                                background: '#F0EBFF',
+                                background: 'var(--brand-indigo-soft)',
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
                                 marginBottom: '1rem',
                             }}>
-                                <Wrench size={24} color="#6366F1" />
+                                <Wrench size={24} color="var(--brand-indigo)" />
                             </div>
                             <h3 style={{ fontSize: '1.1rem', fontWeight: 600, marginBottom: '0.5rem', color: 'var(--text-primary)' }}>{toolTitle} is ready</h3>
                             <p style={{

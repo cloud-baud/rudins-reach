@@ -69,7 +69,7 @@ export const TrafficDashboard = () => (
                                 <span style={{
                                     fontSize: '0.7rem',
                                     background: 'rgba(99, 102, 241, 0.1)',
-                                    color: '#6366f1',
+                                    color: 'var(--brand-indigo)',
                                     padding: '0.1rem 0.4rem',
                                     borderRadius: '10px',
                                     border: '1px solid rgba(99, 102, 241, 0.2)'
@@ -94,13 +94,13 @@ export const TrafficDashboard = () => (
                     {/* Card 1 */}
                     <div className="card glass-card hover-card" style={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
                         <div style={{ marginBottom: '1rem', background: 'rgba(99, 102, 241, 0.1)', width: 'fit-content', padding: '0.75rem', borderRadius: '8px' }}>
-                            <BarChart2 size={24} color="#6366f1" />
+                            <BarChart2 size={24} color="var(--brand-indigo)" />
                         </div>
                         <h3 style={{ fontSize: '1.1rem', fontWeight: '700', marginBottom: '0.75rem' }}>Traffic Sources & Engagement</h3>
                         <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', lineHeight: '1.6', flex: 1, marginBottom: '1.5rem' }}>
                             See the channels bringing traffic to competitors and how visitors engage on their websites.
                         </p>
-                        <Link to="/tools/traffic/traffic-analytics" style={{ textDecoration: 'none', color: '#6366f1', fontWeight: '600', display: 'flex', alignItems: 'center', gap: '0.25rem', fontSize: '0.9rem' }}>
+                        <Link to="/tools/traffic/traffic-analytics" style={{ textDecoration: 'none', color: 'var(--brand-indigo)', fontWeight: '600', display: 'flex', alignItems: 'center', gap: '0.25rem', fontSize: '0.9rem' }}>
                             Start now <ArrowRight size={14} />
                         </Link>
                     </div>
@@ -108,13 +108,13 @@ export const TrafficDashboard = () => (
                     {/* Card 2 */}
                     <div className="card glass-card hover-card" style={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
                         <div style={{ marginBottom: '1rem', background: 'rgba(16, 185, 129, 0.1)', width: 'fit-content', padding: '0.75rem', borderRadius: '8px' }}>
-                            <TrendingUp size={24} color="#10b981" />
+                            <TrendingUp size={24} color="var(--color-success)" />
                         </div>
                         <h3 style={{ fontSize: '1.1rem', fontWeight: '700', marginBottom: '0.75rem' }}>Market & Industry Benchmarking</h3>
                         <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', lineHeight: '1.6', flex: 1, marginBottom: '1.5rem' }}>
                             Compare your market position, growth, and reach across 190+ markets to spot gaps and scale.
                         </p>
-                        <Link to="/tools/traffic/market-overview" style={{ textDecoration: 'none', color: '#10b981', fontWeight: '600', display: 'flex', alignItems: 'center', gap: '0.25rem', fontSize: '0.9rem' }}>
+                        <Link to="/tools/traffic/market-overview" style={{ textDecoration: 'none', color: 'var(--color-success)', fontWeight: '600', display: 'flex', alignItems: 'center', gap: '0.25rem', fontSize: '0.9rem' }}>
                             Start now <ArrowRight size={14} />
                         </Link>
                     </div>
@@ -122,13 +122,13 @@ export const TrafficDashboard = () => (
                     {/* Card 3 */}
                     <div className="card glass-card hover-card" style={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
                         <div style={{ marginBottom: '1rem', background: 'rgba(236, 72, 153, 0.1)', width: 'fit-content', padding: '0.75rem', borderRadius: '8px' }}>
-                            <Users size={24} color="#ec4899" />
+                            <Users size={24} color="var(--chart-pink)" />
                         </div>
                         <h3 style={{ fontSize: '1.1rem', fontWeight: '700', marginBottom: '0.75rem' }}>Audience Insights</h3>
                         <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', lineHeight: '1.6', flex: 1, marginBottom: '1.5rem' }}>
                             Explore audience demographics, behavior, income, and interests to refine targeting.
                         </p>
-                        <Link to="/tools/traffic/audience-overview" style={{ textDecoration: 'none', color: '#ec4899', fontWeight: '600', display: 'flex', alignItems: 'center', gap: '0.25rem', fontSize: '0.9rem' }}>
+                        <Link to="/tools/traffic/audience-overview" style={{ textDecoration: 'none', color: 'var(--chart-pink)', fontWeight: '600', display: 'flex', alignItems: 'center', gap: '0.25rem', fontSize: '0.9rem' }}>
                             Start now <ArrowRight size={14} />
                         </Link>
                     </div>
@@ -136,13 +136,13 @@ export const TrafficDashboard = () => (
                     {/* Card 4 */}
                     <div className="card glass-card hover-card" style={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
                         <div style={{ marginBottom: '1rem', background: 'rgba(245, 158, 11, 0.1)', width: 'fit-content', padding: '0.75rem', borderRadius: '8px' }}>
-                            <Eye size={24} color="#f59e0b" />
+                            <Eye size={24} color="var(--color-warning)" />
                         </div>
                         <h3 style={{ fontSize: '1.1rem', fontWeight: '700', marginBottom: '0.75rem' }}>Competitor Monitoring</h3>
                         <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', lineHeight: '1.6', flex: 1, marginBottom: '1.5rem' }}>
                             Get automated alerts on competitor campaigns, content, and shifts—so you can react first.
                         </p>
-                        <Link to="/tools/traffic/eyeon" style={{ textDecoration: 'none', color: '#f59e0b', fontWeight: '600', display: 'flex', alignItems: 'center', gap: '0.25rem', fontSize: '0.9rem' }}>
+                        <Link to="/tools/traffic/eyeon" style={{ textDecoration: 'none', color: 'var(--color-warning)', fontWeight: '600', display: 'flex', alignItems: 'center', gap: '0.25rem', fontSize: '0.9rem' }}>
                             Start now <ArrowRight size={14} />
                         </Link>
                     </div>
@@ -197,7 +197,7 @@ export const ContentDashboard = () => (
                         <Link to="/tools/content/topic-research" className="card glass-card hover-card" style={{ cursor: 'pointer', display: 'block' }}>
                             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem' }}>
                                 <div style={{ background: 'rgba(99, 102, 241, 0.1)', padding: '0.5rem', borderRadius: '8px' }}>
-                                    <Target size={20} color="#6366f1" />
+                                    <Target size={20} color="var(--brand-indigo)" />
                                 </div>
                             </div>
                             <h3 style={{ fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem' }}>Topic Research</h3>
@@ -210,7 +210,7 @@ export const ContentDashboard = () => (
                         <Link to="/tools/content/seo-content-template" className="card glass-card hover-card" style={{ cursor: 'pointer', display: 'block' }}>
                             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem' }}>
                                 <div style={{ background: 'rgba(16, 185, 129, 0.1)', padding: '0.5rem', borderRadius: '8px' }}>
-                                    <FileText size={20} color="#10b981" />
+                                    <FileText size={20} color="var(--color-success)" />
                                 </div>
                             </div>
                             <h3 style={{ fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem' }}>SEO Content Template</h3>
@@ -223,7 +223,7 @@ export const ContentDashboard = () => (
                         <Link to="/tools/content/content-audit" className="card glass-card hover-card" style={{ cursor: 'pointer', display: 'block' }}>
                             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem' }}>
                                 <div style={{ background: 'rgba(239, 68, 68, 0.1)', padding: '0.5rem', borderRadius: '8px' }}>
-                                    <AlertCircle size={20} color="#ef4444" />
+                                    <AlertCircle size={20} color="var(--color-error)" />
                                 </div>
                             </div>
                             <h3 style={{ fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem' }}>Content Audit</h3>
@@ -241,7 +241,7 @@ export const ContentDashboard = () => (
                         <Link to="/tools/content/seo-writing-assistant" className="card glass-card hover-card" style={{ cursor: 'pointer', display: 'block' }}>
                             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem' }}>
                                 <div style={{ background: 'rgba(245, 158, 11, 0.1)', padding: '0.5rem', borderRadius: '8px' }}>
-                                    <Edit3 size={20} color="#f59e0b" />
+                                    <Edit3 size={20} color="var(--color-warning)" />
                                 </div>
                             </div>
                             <h3 style={{ fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem' }}>SEO Writing Assistant</h3>
@@ -254,7 +254,7 @@ export const ContentDashboard = () => (
                         <Link to="/tools/content/contentshake-ai" className="card glass-card hover-card" style={{ cursor: 'pointer', display: 'block' }}>
                             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem' }}>
                                 <div style={{ background: 'rgba(59, 130, 246, 0.1)', padding: '0.5rem', borderRadius: '8px' }}>
-                                    <Zap size={20} color="#3b82f6" />
+                                    <Zap size={20} color="var(--chart-blue)" />
                                 </div>
                             </div>
                             <h3 style={{ fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem' }}>ContentShake AI</h3>
@@ -280,7 +280,7 @@ export const ContentDashboard = () => (
                         <Link to="/tools/content/content-optimizer" className="card glass-card hover-card" style={{ cursor: 'pointer', display: 'block' }}>
                             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem' }}>
                                 <div style={{ background: 'rgba(59, 130, 246, 0.1)', padding: '0.5rem', borderRadius: '8px' }}>
-                                    <Edit3 size={20} color="#3b82f6" />
+                                    <Edit3 size={20} color="var(--chart-blue)" />
                                 </div>
                             </div>
                             <h3 style={{ fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem' }}>Content Optimizer</h3>
@@ -293,7 +293,7 @@ export const ContentDashboard = () => (
                         <Link to="/tools/content/post-tracking" className="card glass-card hover-card" style={{ cursor: 'pointer', display: 'block' }}>
                             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem' }}>
                                 <div style={{ background: 'rgba(16, 185, 129, 0.1)', padding: '0.5rem', borderRadius: '8px' }}>
-                                    <TrendingUp size={20} color="#10b981" />
+                                    <TrendingUp size={20} color="var(--color-success)" />
                                 </div>
                             </div>
                             <h3 style={{ fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem' }}>Post Tracking</h3>
@@ -311,7 +311,7 @@ export const ContentDashboard = () => (
                         <Link to="/tools/content/marketing-calendar" className="card glass-card hover-card" style={{ cursor: 'pointer', display: 'block' }}>
                             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem' }}>
                                 <div style={{ background: 'rgba(236, 72, 153, 0.1)', padding: '0.5rem', borderRadius: '8px' }}>
-                                    <Calendar size={20} color="#ec4899" />
+                                    <Calendar size={20} color="var(--chart-pink)" />
                                 </div>
                             </div>
                             <h3 style={{ fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem' }}>Marketing Calendar</h3>
@@ -324,7 +324,7 @@ export const ContentDashboard = () => (
                         <Link to="/tools/content/my-content" className="card glass-card hover-card" style={{ cursor: 'pointer', display: 'block' }}>
                             <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem' }}>
                                 <div style={{ background: 'rgba(99, 102, 241, 0.1)', padding: '0.5rem', borderRadius: '8px' }}>
-                                    <FileText size={20} color="#6366f1" />
+                                    <FileText size={20} color="var(--brand-indigo)" />
                                 </div>
                             </div>
                             <h3 style={{ fontSize: '1.1rem', fontWeight: '600', marginBottom: '0.5rem' }}>My Content</h3>
@@ -344,7 +344,7 @@ export const SocialDashboard = () => (
     <DashboardLayout SidebarComponent={SocialSidebar}>
         <div className="content-scrollable">
             <Header title="Social Media Tracker" icon={MessageCircle} />
-            <div className="seo-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1.5rem' }}>
+            <div className="seo-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1.5rem' }}>
                 <MetricCard label="Total Audience" value="45.2K" subtext="+240" />
                 <MetricCard label="Engagement" value="3.8%" subtext="+0.2%" />
                 <MetricCard label="Activity" value="12 Posts" />
@@ -372,7 +372,7 @@ export const AdDashboard = () => (
                             background: 'var(--bg-body)',
                             border: '1px solid var(--border-light)',
                             borderRadius: '6px',
-                            color: 'white',
+                            color: 'var(--text-primary)',
                             fontSize: '0.95rem'
                         }}
                     />
@@ -395,7 +395,7 @@ export const AdDashboard = () => (
                     <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem' }}>
                         <h3 className="widget-title" style={{ fontSize: '1.1rem', fontWeight: 600 }}>Paid Search Trends</h3>
                         <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', display: 'flex', gap: '0.5rem' }}>
-                            <span style={{ padding: '0.2rem 0.6rem', background: 'var(--bg-body)', borderRadius: '4px', color: 'white' }}>1M</span>
+                            <span style={{ padding: '0.2rem 0.6rem', background: 'var(--bg-body)', borderRadius: '4px', color: 'var(--text-primary)' }}>1M</span>
                             <span style={{ padding: '0.2rem 0.6rem', cursor: 'pointer' }}>6M</span>
                             <span style={{ padding: '0.2rem 0.6rem', cursor: 'pointer' }}>1Y</span>
                             <span style={{ padding: '0.2rem 0.6rem', cursor: 'pointer' }}>All</span>
@@ -413,7 +413,7 @@ export const AdDashboard = () => (
                     }}>
                         {/* Fake chart bars */}
                         {[30, 45, 35, 50, 60, 55, 70, 65, 80, 75, 60, 85].map((h, i) => (
-                            <div key={i} style={{ width: '100%', height: `${h}%`, background: '#6366f1', opacity: 0.7, borderRadius: '2px 2px 0 0' }}></div>
+                            <div key={i} style={{ width: '100%', height: `${h}%`, background: 'var(--brand-indigo)', opacity: 0.7, borderRadius: '2px 2px 0 0' }}></div>
                         ))}
                     </div>
                 </div>
@@ -430,7 +430,7 @@ export const AdDashboard = () => (
                             { kw: 'lead generation tools', vol: '6.1K', cpc: '$15.75' }
                         ].map((item, i) => (
                             <div key={i} style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.9rem', borderBottom: '1px solid var(--border-light)', paddingBottom: '0.5rem' }}>
-                                <span style={{ color: '#6366f1' }}>{item.kw}</span>
+                                <span style={{ color: 'var(--brand-indigo)' }}>{item.kw}</span>
                                 <div style={{ display: 'flex', gap: '1rem', color: 'var(--text-secondary)', fontSize: '0.8rem' }}>
                                     <span>{item.vol}</span>
                                     <span>{item.cpc}</span>
@@ -480,9 +480,9 @@ export const AdDashboard = () => (
                             { title: '#1 Marketing Automation Tool', desc: 'Automate your marketing campaigns with ease. Email, social, and more all in one place.', display: 'www.example.com/marketing' }
                         ].map((ad, i) => (
                             <div key={i} style={{ background: 'var(--bg-body)', padding: '1rem', borderRadius: '6px', border: '1px solid var(--border-light)' }}>
-                                <div style={{ color: '#10b981', fontSize: '0.75rem', fontWeight: 'bold', marginBottom: '0.25rem' }}>Ad</div>
-                                <div style={{ color: '#6366f1', fontSize: '1rem', fontWeight: 600, marginBottom: '0.25rem', textDecoration: 'underline' }}>{ad.title}</div>
-                                <div style={{ color: '#10b981', fontSize: '0.85rem', marginBottom: '0.5rem' }}>{ad.display}</div>
+                                <div style={{ color: 'var(--color-success)', fontSize: '0.75rem', fontWeight: 'bold', marginBottom: '0.25rem' }}>Ad</div>
+                                <div style={{ color: 'var(--brand-indigo)', fontSize: '1rem', fontWeight: 600, marginBottom: '0.25rem', textDecoration: 'underline' }}>{ad.title}</div>
+                                <div style={{ color: 'var(--color-success)', fontSize: '0.85rem', marginBottom: '0.5rem' }}>{ad.display}</div>
                                 <div style={{ color: 'var(--text-primary)', fontSize: '0.9rem', lineHeight: '1.4' }}>{ad.desc}</div>
                             </div>
                         ))}
@@ -535,7 +535,7 @@ export const LocalDashboard = () => (
                                     padding: '0.75rem 1rem 0.75rem 3rem',
                                     fontSize: '1rem',
                                     outline: 'none',
-                                    color: '#1f2937'
+                                    color: 'var(--text-primary)'
                                 }}
                             />
                         </div>
@@ -564,7 +564,7 @@ export const LocalDashboard = () => (
                 <div className="card glass-card hover-card" style={{ cursor: 'pointer', display: 'flex', flexDirection: 'column' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '1rem' }}>
                         <div style={{ background: 'rgba(99, 102, 241, 0.1)', padding: '0.75rem', borderRadius: '12px' }}>
-                            <FileText size={24} color="#6366f1" />
+                            <FileText size={24} color="var(--brand-indigo)" />
                         </div>
                         <h3 style={{ fontSize: '1.25rem', fontWeight: '700' }}>Listing Management</h3>
                     </div>
@@ -574,7 +574,7 @@ export const LocalDashboard = () => (
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                         <div style={{ display: 'flex', gap: '0.5rem' }}>
                             {['Google', 'Facebook', 'Yelp', 'Apple'].map(n => (
-                                <span key={n} style={{ fontSize: '0.75rem', background: 'rgba(255,255,255,0.05)', padding: '0.25rem 0.5rem', borderRadius: '4px', color: 'var(--text-primary)' }}>{n}</span>
+                                <span key={n} style={{ fontSize: '0.75rem', background: 'var(--bg-card-hover)', padding: '0.25rem 0.5rem', borderRadius: '4px', color: 'var(--text-primary)' }}>{n}</span>
                             ))}
                         </div>
                         <button className="btn btn-secondary btn-sm">Check Listings</button>
@@ -585,7 +585,7 @@ export const LocalDashboard = () => (
                 <div className="card glass-card hover-card" style={{ cursor: 'pointer', display: 'flex', flexDirection: 'column' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '1rem' }}>
                         <div style={{ background: 'rgba(16, 185, 129, 0.1)', padding: '0.75rem', borderRadius: '12px' }}>
-                            <MessageSquare size={24} color="#10b981" />
+                            <MessageSquare size={24} color="var(--color-success)" />
                         </div>
                         <h3 style={{ fontSize: '1.25rem', fontWeight: '700' }}>Review Management</h3>
                     </div>
@@ -593,7 +593,7 @@ export const LocalDashboard = () => (
                         Monitor and reply to reviews from multiple platforms in one place. Use AI to generate professional responses instantly.
                     </p>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                        <div style={{ fontSize: '0.9rem', color: '#10b981', fontWeight: '600' }}>
+                        <div style={{ fontSize: '0.9rem', color: 'var(--color-success)', fontWeight: '600' }}>
                             <span style={{ marginRight: '0.5rem' }}>★ 4.8</span>
                             <span style={{ color: 'var(--text-secondary)', fontWeight: '400' }}>Avg. Rating</span>
                         </div>
@@ -605,7 +605,7 @@ export const LocalDashboard = () => (
                 <div className="card glass-card hover-card" style={{ cursor: 'pointer', display: 'flex', flexDirection: 'column' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '1rem' }}>
                         <div style={{ background: 'rgba(239, 68, 68, 0.1)', padding: '0.75rem', borderRadius: '12px' }}>
-                            <MapPin size={24} color="#ef4444" />
+                            <MapPin size={24} color="var(--color-error)" />
                         </div>
                         <h3 style={{ fontSize: '1.25rem', fontWeight: '700' }}>Map Rank Tracker</h3>
                     </div>
@@ -619,7 +619,7 @@ export const LocalDashboard = () => (
                 <div className="card glass-card hover-card" style={{ cursor: 'pointer', display: 'flex', flexDirection: 'column' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '1rem' }}>
                         <div style={{ background: 'rgba(245, 158, 11, 0.1)', padding: '0.75rem', borderRadius: '12px' }}>
-                            <Zap size={24} color="#f59e0b" />
+                            <Zap size={24} color="var(--color-warning)" />
                         </div>
                         <h3 style={{ fontSize: '1.25rem', fontWeight: '700' }}>GBP Optimization</h3>
                     </div>
@@ -648,7 +648,7 @@ export const PRDashboard = () => (
                 <MetricCard label="Media Reach" value="450K" />
                 <div className="card glass-card span-3">
                     <h3 className="widget-title">Brand Sentiment</h3>
-                    <div style={{ height: '200px', background: 'rgba(255,255,255,0.02)', marginTop: '1rem', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-secondary)' }}>
+                    <div style={{ height: '200px', background: 'var(--bg-card-hover)', marginTop: '1rem', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-secondary)' }}>
                         Sentiment Chart Placeholder
                     </div>
                 </div>
@@ -696,7 +696,7 @@ export const AgencyDashboard = () => (
                                         padding: '0.2rem 0.5rem',
                                         borderRadius: '4px',
                                         background: client.status === 'Active' ? 'rgba(16, 185, 129, 0.2)' : 'rgba(239, 68, 68, 0.2)',
-                                        color: client.status === 'Active' ? '#10b981' : '#ef4444'
+                                        color: client.status === 'Active' ? 'var(--color-success)' : 'var(--color-error)'
                                     }}>
                                         {client.status}
                                     </span>
@@ -712,7 +712,7 @@ export const AgencyDashboard = () => (
                     <div className="card glass-card">
                         <h3 className="widget-title" style={{ marginBottom: '1rem' }}>Lead Generation</h3>
                         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', flexDirection: 'column', padding: '1rem 0' }}>
-                            <div style={{ fontSize: '2.5rem', fontWeight: 'bold', color: '#6366f1' }}>12</div>
+                            <div style={{ fontSize: '2.5rem', fontWeight: 'bold', color: 'var(--brand-indigo)' }}>12</div>
                             <div style={{ color: 'var(--text-secondary)', marginBottom: '1rem' }}>High Quality Leads</div>
                             <Link to="/tools/agency/crm" className="btn btn-primary btn-sm" style={{ textDecoration: 'none', display: 'inline-block' }}>Go to CRM</Link>
                         </div>

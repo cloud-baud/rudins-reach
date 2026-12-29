@@ -1,11 +1,13 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import { ResponsiveCopy } from 'synolic.core/blueprints'
+import { BrandLogo } from 'synolic.core/theme'
 import { Search, ArrowRight, CheckCircle, BarChart2, Globe, Sparkles, Users, TrendingUp, Shield } from 'lucide-react'
 
 const Portal = () => {
     return (
         <div className="portal-wrapper" style={{
-            minHeight: '100vh',
+            height: '100dvh',
             background: 'linear-gradient(150deg, #1E1B4B 0%, #312E81 40%, #4338CA 100%)',
             color: 'white',
             overflowY: 'auto',
@@ -21,7 +23,7 @@ const Portal = () => {
                 zIndex: 10,
             }}>
                 <div className="logo">
-                    <span className="logo-icon" style={{ color: '#FF642D', fontSize: '1.75rem' }}>▲</span>
+                    <span className="logo-tile"><BrandLogo className="object-contain" sizePx={32} /></span>
                     <span className="logo-text" style={{ fontWeight: 800, fontSize: '1.3rem' }}>Rudins Reach</span>
                 </div>
                 <div className="portal-actions" style={{ display: 'flex', alignItems: 'center', gap: '1.5rem' }}>
@@ -29,14 +31,14 @@ const Portal = () => {
                     <a href="#" className="nav-link">Pricing</a>
                     <a href="#" className="nav-link">Enterprise</a>
                     <a href="/dashboard" className="btn btn-secondary btn-sm" style={{ background: 'transparent', borderColor: 'rgba(255,255,255,0.3)', color: 'white' }}>Sign in</a>
-                    <Link to="/dashboard" className="btn btn-lg" style={{ background: '#FF642D', color: 'white', fontWeight: 700, border: 'none', padding: '10px 24px', fontSize: '0.9rem' }}>Try It Free →</Link>
+                    <Link to="/dashboard" className="btn btn-lg" style={{ background: 'var(--brand-orange)', color: 'var(--accent-fg)', fontWeight: 700, border: 'none', padding: '10px 24px', fontSize: '0.9rem' }}>Try It Free →</Link>
                 </div>
             </header>
 
             {/* Hero */}
             <main style={{ maxWidth: '1200px', margin: '0 auto', padding: '0 3rem', position: 'relative' }}>
                 <section style={{ padding: '5rem 0 4rem', position: 'relative' }}>
-                    <div className="hero-split" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '4rem', alignItems: 'center' }}>
+                    <div className="hero-split">
                         <div style={{ position: 'relative', zIndex: 2 }}>
                             <div style={{
                                 display: 'inline-flex',
@@ -73,13 +75,16 @@ const Portal = () => {
                                 marginBottom: '2rem',
                                 maxWidth: '460px',
                             }}>
-                                Get measurable results from online marketing. SEO, content, competitor research, PPC, and social media — all in one platform.
+                                <ResponsiveCopy
+                                    desktop="Get measurable results from online marketing. SEO, content, competitor research, PPC, and social media — all in one platform."
+                                    mobile="SEO, content, ads and social in one platform."
+                                />
                             </p>
 
                             <div style={{ display: 'flex', gap: '0.75rem', marginBottom: '2rem' }}>
                                 <Link to="/dashboard" className="btn btn-lg" style={{
-                                    background: '#FF642D',
-                                    color: 'white',
+                                    background: 'var(--brand-orange)',
+                                    color: 'var(--accent-fg)',
                                     fontWeight: 700,
                                     border: 'none',
                                     boxShadow: '0 4px 20px rgba(255, 100, 45, 0.4)',
@@ -121,7 +126,7 @@ const Portal = () => {
                                 color: '#191B23',
                                 boxShadow: '0 25px 60px rgba(0,0,0,0.3)',
                             }}>
-                                <div style={{ fontSize: '0.7rem', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.1em', color: '#6B7280', marginBottom: '0.25rem' }}>Domain</div>
+                                <div style={{ fontSize: '0.7rem', fontWeight: 600, letterSpacing: '0.1em', color: '#6B7280', marginBottom: '0.25rem' }}>Domain</div>
                                 <h3 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '0.5rem' }}>Enter a domain or subdomain</h3>
                                 <div style={{
                                     display: 'flex',
@@ -139,8 +144,8 @@ const Portal = () => {
                                         color: '#191B23',
                                     }} />
                                     <Link to="/dashboard" style={{
-                                        background: '#FF642D',
-                                        color: 'white',
+                                        background: 'var(--brand-orange)',
+                                        color: 'var(--accent-fg)',
                                         padding: '0.85rem 1.5rem',
                                         border: 'none',
                                         fontWeight: 700,
@@ -207,7 +212,7 @@ const Portal = () => {
                     background: 'rgba(255,255,255,0.05)',
                     borderRadius: '16px',
                     display: 'grid',
-                    gridTemplateColumns: 'repeat(4, 1fr)',
+                    gridTemplateColumns: 'repeat(auto-fit, minmax(110px, 1fr))',
                     gap: '2rem',
                     textAlign: 'center',
                     marginBottom: '4rem',
@@ -232,7 +237,7 @@ const Portal = () => {
                     <h2 style={{ fontSize: '2rem', fontWeight: 800, textAlign: 'center', marginBottom: '0.5rem' }}>Everything you need to dominate search</h2>
                     <p style={{ textAlign: 'center', color: 'rgba(255,255,255,0.6)', marginBottom: '3rem', fontSize: '1.1rem' }}>55+ tools for SEO, PPC, content, social media, and competitive research.</p>
 
-                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '1.5rem' }}>
+                    <div className="grid-3">
                         {[
                             { title: 'SEO Toolkit', desc: 'Boost organic traffic with domain analytics, keyword research, backlink audit, and site audit tools.', icon: <Search size={24} />, color: '#006DFF' },
                             { title: 'Content Marketing', desc: 'Plan and execute a winning content strategy with topic research and AI writing assistant.', icon: <BarChart2 size={24} />, color: '#008B4B' },
@@ -263,7 +268,7 @@ const Portal = () => {
                                     width: '48px',
                                     height: '48px',
                                     borderRadius: '12px',
-                                    background: `${feat.color}20`,
+                                    background: `color-mix(in srgb, ${feat.color} 13%, transparent)`,
                                     display: 'flex',
                                     alignItems: 'center',
                                     justifyContent: 'center',
@@ -288,8 +293,8 @@ const Portal = () => {
                     <h2 style={{ fontSize: '2rem', fontWeight: 800, marginBottom: '1rem' }}>Ready to grow your online presence?</h2>
                     <p style={{ color: 'rgba(255,255,255,0.6)', marginBottom: '2rem', fontSize: '1.1rem' }}>Join 10 million marketers who use Rudins Reach to get measurable results.</p>
                     <Link to="/dashboard" className="btn btn-lg" style={{
-                        background: '#FF642D',
-                        color: 'white',
+                        background: 'var(--brand-orange)',
+                        color: 'var(--accent-fg)',
                         fontWeight: 700,
                         border: 'none',
                         boxShadow: '0 4px 20px rgba(255, 100, 45, 0.4)',

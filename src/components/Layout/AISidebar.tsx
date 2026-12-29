@@ -28,7 +28,7 @@ const AISidebar = () => {
                 padding: '0.75rem 1rem',
                 borderBottom: '1px solid var(--border-light)',
             }}>
-                <div style={{ fontSize: '0.65rem', color: 'var(--text-tertiary)', marginBottom: '2px', textTransform: 'uppercase', fontWeight: 600, letterSpacing: '0.05em' }}>Toolkit</div>
+                <div style={{ fontSize: '0.65rem', color: 'var(--text-tertiary)', marginBottom: '2px', fontWeight: 600, letterSpacing: '0.05em' }}>Toolkit</div>
                 <div style={{
                     fontWeight: 600,
                     color: 'var(--text-primary)',
@@ -68,9 +68,9 @@ const SidebarItem = ({ label, active = false }: { label: string, active?: boolea
     <div style={{
         padding: '0.4rem 1rem',
         fontSize: '0.85rem',
-        color: active ? '#6366F1' : 'var(--text-primary)',
-        backgroundColor: active ? '#F0EBFF' : 'transparent',
-        borderLeft: active ? '3px solid #6366F1' : '3px solid transparent',
+        color: active ? 'var(--brand-indigo)' : 'var(--text-primary)',
+        backgroundColor: active ? 'var(--brand-indigo-soft)' : 'transparent',
+        borderLeft: active ? '3px solid var(--brand-indigo)' : '3px solid transparent',
         cursor: 'pointer',
         fontWeight: active ? 600 : 400,
         transition: 'all 0.15s',
@@ -88,7 +88,6 @@ const SidebarSection = ({ title, isOpen, onToggle, children }: {
             fontSize: '0.7rem',
             fontWeight: 700,
             color: 'var(--text-tertiary)',
-            textTransform: 'uppercase',
             cursor: 'pointer',
             display: 'flex',
             alignItems: 'center',
@@ -114,9 +113,9 @@ const SidebarSubItem = ({ label, category }: { label: string, category: string }
             display: 'block',
             padding: '0.3rem 1rem 0.3rem 1.5rem',
             fontSize: '0.83rem',
-            color: isActive ? '#6366F1' : 'var(--text-secondary)',
-            backgroundColor: isActive ? '#F0EBFF' : 'transparent',
-            borderLeft: isActive ? '3px solid #6366F1' : '3px solid transparent',
+            color: isActive ? 'var(--brand-indigo)' : 'var(--text-secondary)',
+            backgroundColor: isActive ? 'var(--brand-indigo-soft)' : 'transparent',
+            borderLeft: isActive ? '3px solid var(--brand-indigo)' : '3px solid transparent',
             cursor: 'pointer',
             textDecoration: 'none',
             fontWeight: isActive ? 600 : 400,

@@ -1,61 +1,87 @@
+@import "synolic.core/typography.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 /* ============================================================
-   Rudins Reach — Semrush-Style Design System
-   Light mode, information-dense, production-grade
+   Rudins Reach design system
+   Neutral, status and accent colours come from the Synolic theme.
+   Purple, indigo and the chart colours belong to this brand.
    ============================================================ */
 
 /* ---- CSS Variables (Semrush Palette) ---- */
 :root {
-    /* Core Brand */
-    --brand-orange: #FF642D;
-    --brand-orange-hover: #E5551F;
-    --brand-indigo: #6366F1;
+    /* First-paint values. AppearanceProvider sets the live ones. */
+    --bg-primary: #F5F5F5;
+    --bg-secondary: #EDEEF1;
+    --bg-surface: #FFFFFF;
+    --bg-elevated: #FAFAFA;
+    --text-primary: #191B23;
+    --text-secondary: #4B5563;
+    --text-muted: #6B7280;
+    --border: #E5E7EB;
+    --border-strong: #D1D5DB;
+    --accent: #FF642D;
+    --accent-fg: #191B23;
+    --accent-soft: rgba(255, 100, 45, 0.11);
+    --status-ok: #008B4B;
+    --status-warn: #B45309;
+    --status-error: #D93025;
+    --status-info: #006DFF;
+
+    /* Brand */
+    --brand-orange: var(--accent);
+    --brand-orange-hover: color-mix(in srgb, var(--accent) 88%, black);
+    --brand-indigo: #5558E3;
+    --brand-indigo-fg: #FFFFFF;
+    --brand-indigo-soft: color-mix(in srgb, var(--brand-indigo) 12%, transparent);
     --brand-purple: #373359;
     --brand-purple-light: #534F77;
+    --brand-logo-tile: #FFFFFF;
 
     /* Backgrounds */
-    --bg-body: #F5F5F5;
-    --bg-white: #FFFFFF;
-    --bg-sidebar: #FCFCFC;
-    --bg-sidebar-primary: #F3F3F3;
-    --bg-sidebar-hover: #EDEEF1;
-    --bg-sidebar-active: #E8E0FD;
-    --bg-topnav: #373359;
-    --bg-input: #EDEEF1;
-    --bg-card: #FFFFFF;
-    --bg-card-hover: #FAFAFA;
+    --bg-body: var(--bg-primary);
+    --bg-white: var(--bg-surface);
+    --bg-sidebar: var(--bg-surface);
+    --bg-sidebar-primary: var(--bg-secondary);
+    --bg-sidebar-hover: color-mix(in srgb, var(--text-primary) 8%, transparent);
+    --bg-sidebar-active: color-mix(in srgb, var(--brand-indigo) 18%, transparent);
+    --bg-topnav: var(--brand-purple);
+    --bg-input: var(--bg-secondary);
+    --bg-card: var(--bg-surface);
+    --bg-card-hover: var(--bg-elevated);
 
     /* Text */
-    --text-primary: #191B23;
-    --text-secondary: #6B7280;
-    --text-tertiary: #9CA3AF;
+    --text-tertiary: var(--text-muted);
     --text-on-dark: #FFFFFF;
-    --text-link: #006DFF;
-    --text-link-hover: #0052CC;
+    --text-link: var(--chart-blue);
+    --text-link-hover: color-mix(in srgb, var(--chart-blue) 80%, var(--text-primary));
 
     /* Borders */
-    --border-light: #E5E7EB;
-    --border-medium: #D1D5DB;
-    --border-focus: #006DFF;
+    --border-light: var(--border);
+    --border-medium: var(--border-strong);
+    --border-focus: var(--chart-blue);
 
     /* Semantic */
-    --color-success: #008B4B;
-    --color-success-bg: #E8F5E9;
-    --color-warning: #E8A800;
-    --color-warning-bg: #FFF8E1;
-    --color-error: #D93025;
-    --color-error-bg: #FDE7E7;
-    --color-info: #006DFF;
-    --color-info-bg: #E3F2FD;
+    --color-success: color-mix(in srgb, var(--status-ok) 80%, var(--text-primary));
+    --color-success-bg: color-mix(in srgb, var(--status-ok) 13%, transparent);
+    --color-warning: color-mix(in srgb, var(--status-warn) 80%, var(--text-primary));
+    --color-warning-bg: color-mix(in srgb, var(--status-warn) 13%, transparent);
+    --color-error: color-mix(in srgb, var(--status-error) 80%, var(--text-primary));
+    --color-error-bg: color-mix(in srgb, var(--status-error) 13%, transparent);
+    --color-info: var(--chart-blue);
+    --color-info-bg: color-mix(in srgb, var(--chart-blue) 12%, transparent);
 
     /* Chart Colors */
-    --chart-blue: #006DFF;
-    --chart-green: #008B4B;
-    --chart-orange: #FF642D;
-    --chart-purple: #6366F1;
-    --chart-red: #D93025;
-    --chart-yellow: #E8A800;
+    --chart-blue: #0062E6;
+    --chart-green: var(--status-ok);
+    --chart-orange: var(--accent);
+    --chart-purple: var(--brand-indigo);
+    --chart-red: var(--status-error);
+    --chart-yellow: var(--status-warn);
     --chart-teal: #0097A7;
-    --chart-pink: #E91E63;
+    --chart-pink: #D81B60;
+    --chart-pink-soft: color-mix(in srgb, var(--chart-pink) 12%, transparent);
 
     /* Shadows */
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
@@ -79,12 +105,24 @@
     --radius-round: 50%;
 
     /* Typography */
-    --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-ui: var(--font-sans);
 
     /* Layout */
     --sidebar-primary-w: 72px;
     --sidebar-secondary-w: 240px;
     --topnav-h: 48px;
+    --footer-h: 40px;
+}
+
+.dark {
+    --brand-indigo: #A5A8FF;
+    --brand-indigo-fg: #191B23;
+    --color-success: color-mix(in srgb, var(--status-ok) 45%, white);
+    --color-warning: color-mix(in srgb, var(--status-warn) 45%, white);
+    --color-error: color-mix(in srgb, var(--status-error) 45%, white);
+    --chart-blue: #6EA8FF;
+    --chart-pink: #FF7EB0;
+    --chart-teal: #4DD0E1;
 }
 
 /* ---- Reset & Base ---- */
@@ -105,7 +143,7 @@ html {
 body {
     background-color: var(--bg-body);
     color: var(--text-primary);
-    font-family: var(--font-ui);
+    font-family: var(--font-sans);
     line-height: 1.5;
     overflow: hidden;
 }
@@ -127,6 +165,13 @@ textarea {
     font-size: inherit;
 }
 
+input,
+select,
+textarea {
+    background-color: transparent;
+    color: inherit;
+}
+
 /* ---- App Shell ---- */
 .app-container {
     display: flex;
@@ -142,6 +187,54 @@ textarea {
     overflow: hidden;
     min-width: 0;
     background-color: var(--bg-body);
+    padding-bottom: var(--footer-h);
+}
+
+.mobile-header-actions {
+    margin-left: auto;
+}
+
+.mobile-header-actions button {
+    background: none;
+    border: none;
+    color: inherit;
+    padding: 6px;
+    cursor: pointer;
+}
+
+.logo-tile {
+    display: inline-flex;
+    padding: 4px;
+    border-radius: var(--radius-lg);
+    background: var(--brand-logo-tile);
+}
+
+.settings-tabs {
+    display: flex;
+    gap: var(--space-xs);
+    padding: var(--space-sm) var(--space-md);
+    overflow-x: auto;
+    flex-shrink: 0;
+    background: var(--bg-surface);
+    border-bottom: 1px solid var(--border);
+}
+
+.settings-tabs a {
+    padding: 6px 12px;
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+    white-space: nowrap;
+}
+
+.settings-tabs a[aria-current] {
+    background: var(--accent-soft);
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.page-loading {
+    padding: var(--space-xl);
+    color: var(--text-muted);
 }
 
 .content-scrollable {
@@ -202,7 +295,7 @@ textarea {
     border: none;
     border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
     background: var(--brand-orange);
-    color: white;
+    color: var(--accent-fg);
     cursor: pointer;
     display: flex;
     align-items: center;
@@ -246,7 +339,7 @@ textarea {
     height: 28px;
     border-radius: var(--radius-round);
     background: var(--brand-orange);
-    color: white;
+    color: var(--accent-fg);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -297,7 +390,7 @@ textarea {
 
 .btn-primary {
     background: var(--brand-orange);
-    color: white;
+    color: var(--accent-fg);
 }
 
 .btn-primary:hover {
@@ -453,8 +546,8 @@ textarea {
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    background: #F0EBFF;
-    color: #6366F1;
+    background: var(--brand-indigo-soft);
+    color: var(--brand-indigo);
     padding: 3px 10px;
     border-radius: 20px;
     font-size: 0.75rem;
@@ -490,8 +583,8 @@ textarea {
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    background: #FFF0EB;
-    color: var(--brand-orange);
+    background: var(--accent-soft);
+    color: var(--text-primary);
     padding: 3px 10px;
     border-radius: 20px;
     font-size: 0.75rem;
@@ -580,8 +673,6 @@ textarea {
     padding: 8px 0;
     border-bottom: 2px solid var(--border-light);
     font-size: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 0.03em;
 }
 
 .simple-table td {
@@ -744,9 +835,25 @@ textarea {
     }
 }
 
-@media (max-width: 768px) {
-    html {
-        font-size: 13px;
+@media (max-width: 1023px) {
+    :root {
+        --footer-h: 0px;
+    }
+
+    .main-content {
+        padding-bottom: var(--mobile-bottom-bar-height, 64px);
+    }
+
+    .top-nav {
+        display: none;
+    }
+
+    .portal-header {
+        padding: 1rem !important;
+    }
+
+    .portal-header .nav-link {
+        display: none;
     }
 
     .app-container {
@@ -792,14 +899,16 @@ textarea {
     .mobile-overlay {
         display: block !important;
     }
+}
+
+@media (max-width: 768px) {
+    html {
+        font-size: 13px;
+    }
 
     .content-scrollable {
         padding: var(--space-md);
         width: 100%;
-    }
-
-    .top-nav {
-        display: none;
     }
 
     .metric-value-xl {

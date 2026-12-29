@@ -4,7 +4,7 @@ import SEOSidebar from '../components/Layout/SEOSidebar'
 import { Plus, Share, Settings, Info, RefreshCw, Download, ExternalLink, Globe, BarChart2, MousePointer, Search, Link as LinkIcon, FileText, CheckCircle, AlertTriangle, AlertCircle, ArrowUpRight, ArrowDownRight } from 'lucide-react'
 
 // Donut Chart component
-const DonutChart = ({ value, size = 100, strokeWidth = 10, color = '#006DFF', label }: {
+const DonutChart = ({ value, size = 100, strokeWidth = 10, color = 'var(--chart-blue)', label }: {
     value: number, size?: number, strokeWidth?: number, color?: string, label?: string
 }) => {
     const radius = (size - strokeWidth) / 2;
@@ -13,7 +13,7 @@ const DonutChart = ({ value, size = 100, strokeWidth = 10, color = '#006DFF', la
 
     return (
         <svg width={size} height={size} style={{ transform: 'rotate(-90deg)' }}>
-            <circle cx={size / 2} cy={size / 2} r={radius} fill="none" stroke="#E5E7EB" strokeWidth={strokeWidth} />
+            <circle cx={size / 2} cy={size / 2} r={radius} fill="none" stroke="var(--border-light)" strokeWidth={strokeWidth} />
             <circle cx={size / 2} cy={size / 2} r={radius} fill="none" stroke={color} strokeWidth={strokeWidth}
                 strokeDasharray={circumference} strokeDashoffset={offset}
                 strokeLinecap="round" style={{ transition: 'stroke-dashoffset 0.6s ease' }} />
@@ -22,7 +22,7 @@ const DonutChart = ({ value, size = 100, strokeWidth = 10, color = '#006DFF', la
 };
 
 // Mini bar chart
-const MiniBarChart = ({ data, color = '#006DFF' }: { data: number[], color?: string }) => (
+const MiniBarChart = ({ data, color = 'var(--chart-blue)' }: { data: number[], color?: string }) => (
     <div style={{ display: 'flex', alignItems: 'end', gap: '2px', height: '40px' }}>
         {data.map((v, i) => (
             <div key={i} style={{
@@ -42,7 +42,7 @@ const SEODashboard = () => {
         <DashboardLayout SidebarComponent={SEOSidebar}>
             <div className="content-scrollable">
                 {/* Dashboard Header */}
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', marginBottom: '1.5rem' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                         <h1 style={{ fontSize: '1.3rem', fontWeight: 700 }}>SEO Dashboard</h1>
                         <span style={{ color: 'var(--text-link)', fontWeight: 500, fontSize: '0.9rem' }}>cloudbaud.com</span>
@@ -67,11 +67,11 @@ const SEODashboard = () => {
                             </div>
                         </div>
 
-                        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '1.5rem', marginTop: '0.5rem', marginBottom: '1.5rem' }}>
+                        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(90px, 1fr))', gap: '1.5rem', marginTop: '0.5rem', marginBottom: '1.5rem' }}>
                             <div>
                                 <div className="metric-label">AI Visibility</div>
-                                <div className="metric-value-lg" style={{ color: '#6366F1' }}>0</div>
-                                <div style={{ height: '3px', width: '40px', background: 'linear-gradient(90deg, #6366F1, #E5E7EB)', borderRadius: '2px', marginTop: '4px' }} />
+                                <div className="metric-value-lg" style={{ color: 'var(--brand-indigo)' }}>0</div>
+                                <div style={{ height: '3px', width: '40px', background: 'linear-gradient(90deg, var(--brand-indigo), var(--border-light))', borderRadius: '2px', marginTop: '4px' }} />
                             </div>
                             <div>
                                 <div className="metric-label">Mentions</div>
@@ -121,7 +121,7 @@ const SEODashboard = () => {
                             </div>
                         </div>
 
-                        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: '1rem', marginTop: '0.5rem' }}>
+                        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(110px, 1fr))', gap: '1rem', marginTop: '0.5rem' }}>
                             <div style={{ borderRight: '1px solid var(--border-light)', paddingRight: '1rem' }}>
                                 <div className="metric-label">Authority Score <Info size={10} /></div>
                                 <div className="metric-value-xl" style={{ color: 'var(--chart-blue)' }}>20</div>
@@ -177,12 +177,12 @@ const SEODashboard = () => {
                             <svg width="100%" height="60" viewBox="0 0 300 60" preserveAspectRatio="none">
                                 <defs>
                                     <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
-                                        <stop offset="0%" stopColor="#006DFF" stopOpacity="0.15" />
-                                        <stop offset="100%" stopColor="#006DFF" stopOpacity="0" />
+                                        <stop offset="0%" stopColor="var(--chart-blue)" stopOpacity="0.15" />
+                                        <stop offset="100%" stopColor="var(--chart-blue)" stopOpacity="0" />
                                     </linearGradient>
                                 </defs>
                                 <path d="M0,10 L43,12 L86,8 L129,10 L172,5 L215,8 L258,5 L300,5 L300,60 L0,60 Z" fill="url(#areaGrad)" />
-                                <polyline points="0,10 43,12 86,8 129,10 172,5 215,8 258,5 300,5" fill="none" stroke="#006DFF" strokeWidth="2" />
+                                <polyline points="0,10 43,12 86,8 129,10 172,5 215,8 258,5 300,5" fill="none" stroke="var(--chart-blue)" strokeWidth="2" />
                             </svg>
 
                             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
@@ -237,7 +237,7 @@ const SEODashboard = () => {
                         <div style={{ display: 'flex', gap: '2rem', alignItems: 'center', padding: '1rem 0' }}>
                             {/* Donut chart */}
                             <div style={{ position: 'relative', width: '100px', height: '100px', flexShrink: 0 }}>
-                                <DonutChart value={93} size={100} strokeWidth={10} color="#008B4B" />
+                                <DonutChart value={93} size={100} strokeWidth={10} color="var(--color-success)" />
                                 <div style={{
                                     position: 'absolute',
                                     top: '50%',
@@ -245,7 +245,7 @@ const SEODashboard = () => {
                                     transform: 'translate(-50%, -50%)',
                                     textAlign: 'center'
                                 }}>
-                                    <div style={{ fontSize: '1.3rem', fontWeight: 700, color: '#008B4B' }}>93%</div>
+                                    <div style={{ fontSize: '1.3rem', fontWeight: 700, color: 'var(--color-success)' }}>93%</div>
                                     <div style={{ fontSize: '0.6rem', color: 'var(--text-secondary)' }}>Health</div>
                                 </div>
                             </div>
@@ -295,13 +295,13 @@ const SEODashboard = () => {
                                 width: '48px',
                                 height: '48px',
                                 borderRadius: '50%',
-                                background: '#F0EBFF',
+                                background: 'var(--brand-indigo-soft)',
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
                                 margin: '0 auto 1rem'
                             }}>
-                                <FileText size={22} color="#6366F1" />
+                                <FileText size={22} color="var(--brand-indigo)" />
                             </div>
                             <p style={{ color: 'var(--text-secondary)', marginBottom: '1rem', fontSize: '0.85rem', lineHeight: 1.5 }}>
                                 Collect ideas on strategy, content, backlinks, technical SEO and more.
@@ -320,13 +320,13 @@ const SEODashboard = () => {
                                 width: '48px',
                                 height: '48px',
                                 borderRadius: '50%',
-                                background: '#E3F2FD',
+                                background: 'var(--color-info-bg)',
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
                                 margin: '0 auto 1rem'
                             }}>
-                                <LinkIcon size={22} color="#006DFF" />
+                                <LinkIcon size={22} color="var(--chart-blue)" />
                             </div>
                             <p style={{ color: 'var(--text-secondary)', marginBottom: '1rem', fontSize: '0.85rem', lineHeight: 1.5 }}>
                                 Detoxify your backlink portfolio and strengthen your website rankings.
@@ -370,7 +370,7 @@ const SEODashboard = () => {
                                 width: '48px',
                                 height: '48px',
                                 borderRadius: '50%',
-                                background: '#FFF0EB',
+                                background: 'var(--accent-soft)',
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',

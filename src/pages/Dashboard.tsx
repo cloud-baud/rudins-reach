@@ -20,7 +20,7 @@ interface Project {
 }
 
 // Mini sparkline SVG component
-const Sparkline = ({ data, color = '#006DFF', width = 80, height = 24 }: { data: number[], color?: string, width?: number, height?: number }) => {
+const Sparkline = ({ data, color = 'var(--chart-blue)', width = 80, height = 24 }: { data: number[], color?: string, width?: number, height?: number }) => {
     const max = Math.max(...data);
     const min = Math.min(...data);
     const range = max - min || 1;
@@ -72,12 +72,12 @@ const Dashboard = () => {
                 {/* Feature Cards — Semrush "Quick Access" Row */}
                 <div className="grid-3" style={{ marginBottom: '2rem' }}>
                     {[
-                        { title: 'SERP Gap Analyzer', desc: 'Expose competitor weaknesses and sharpen your ranking strategy.', icon: <LayoutGrid size={22} />, color: '#6366F1', badge: 'For you' },
-                        { title: 'Traffic & Market', desc: 'Track competitors, analyze markets, uncover growth opportunities.', icon: <Globe size={22} />, color: '#006DFF', badge: null },
-                        { title: 'Local SEO', desc: 'Manage reviews, boost local search visibility, track local competitors.', icon: <MapPin size={22} />, color: '#FF642D', badge: null },
-                        { title: 'Content Marketing', desc: 'Create SEO-friendly content with AI and competitive data.', icon: <PenTool size={22} />, color: '#008B4B', badge: null },
-                        { title: 'Social Media', desc: 'Find influencers and manage the entire social media cycle.', icon: <Share size={22} />, color: '#E91E63', badge: null },
-                        { title: 'Advertising', desc: 'Research competitors, launch and optimize Google and Meta ads.', icon: <MousePointerClick size={22} />, color: '#E8A800', badge: null },
+                        { title: 'SERP Gap Analyzer', desc: 'Expose competitor weaknesses and sharpen your ranking strategy.', icon: <LayoutGrid size={22} />, color: 'var(--brand-indigo)', badge: 'For you' },
+                        { title: 'Traffic & Market', desc: 'Track competitors, analyze markets, uncover growth opportunities.', icon: <Globe size={22} />, color: 'var(--chart-blue)', badge: null },
+                        { title: 'Local SEO', desc: 'Manage reviews, boost local search visibility, track local competitors.', icon: <MapPin size={22} />, color: 'var(--brand-orange)', badge: null },
+                        { title: 'Content Marketing', desc: 'Create SEO-friendly content with AI and competitive data.', icon: <PenTool size={22} />, color: 'var(--color-success)', badge: null },
+                        { title: 'Social Media', desc: 'Find influencers and manage the entire social media cycle.', icon: <Share size={22} />, color: 'var(--chart-pink)', badge: null },
+                        { title: 'Advertising', desc: 'Research competitors, launch and optimize Google and Meta ads.', icon: <MousePointerClick size={22} />, color: 'var(--color-warning)', badge: null },
                     ].map((card, i) => (
                         <div key={i} className="card animate-in" style={{
                             cursor: 'pointer',
@@ -94,7 +94,7 @@ const Dashboard = () => {
                         >
                             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '0.75rem' }}>
                                 <div style={{
-                                    background: `${card.color}15`,
+                                    background: `color-mix(in srgb, ${card.color} 9%, transparent)`,
                                     padding: '10px',
                                     borderRadius: '10px',
                                     color: card.color,
@@ -122,11 +122,11 @@ const Dashboard = () => {
                         alignItems: 'center',
                         padding: '0.75rem 1.25rem',
                         cursor: 'pointer',
-                        background: copilotOpen ? 'linear-gradient(90deg, #F0EBFF 0%, #FFFFFF 100%)' : 'var(--bg-card)',
-                        borderLeft: copilotOpen ? '3px solid #6366F1' : '3px solid transparent',
+                        background: copilotOpen ? 'linear-gradient(90deg, var(--brand-indigo-soft) 0%, #FFFFFF 100%)' : 'var(--bg-card)',
+                        borderLeft: copilotOpen ? '3px solid var(--brand-indigo)' : '3px solid transparent',
                     }} onClick={() => setCopilotOpen(!copilotOpen)}>
                         <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-                            <Sparkles size={18} color="#6366F1" />
+                            <Sparkles size={18} color="var(--brand-indigo)" />
                             <span style={{ fontWeight: 600, fontSize: '0.9rem' }}>CopilotAI</span>
                             <span style={{ color: 'var(--text-secondary)', fontWeight: 400, fontSize: '0.85rem' }}>— your personal recommendations</span>
                         </div>
@@ -218,37 +218,37 @@ const Dashboard = () => {
                                     </div>
 
                                     {/* Metrics Row */}
-                                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(7, 1fr)', gap: '1rem' }}>
+                                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(90px, 1fr))', gap: '1rem' }}>
                                         <div>
-                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', textTransform: 'uppercase', fontWeight: 600, letterSpacing: '0.03em' }}>SEO</div>
+                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', fontWeight: 600, letterSpacing: '0.03em' }}>SEO</div>
                                             <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
                                                 <CheckCircle size={14} color="var(--color-success)" />
                                             </div>
                                         </div>
                                         <div>
-                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', textTransform: 'uppercase', fontWeight: 600, letterSpacing: '0.03em' }}>AI Visibility</div>
+                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', fontWeight: 600, letterSpacing: '0.03em' }}>AI Visibility</div>
                                             <div style={{ fontWeight: 600, color: 'var(--text-primary)', fontSize: '0.9rem' }}>{project.ai_visibility_text}</div>
-                                            <Sparkline data={[2, 4, 3, 5, 7, 6, 8]} color="#6366F1" width={60} height={16} />
+                                            <Sparkline data={[2, 4, 3, 5, 7, 6, 8]} color="var(--brand-indigo)" width={60} height={16} />
                                         </div>
                                         <div>
-                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', textTransform: 'uppercase', fontWeight: 600, letterSpacing: '0.03em' }}>Mentions</div>
+                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', fontWeight: 600, letterSpacing: '0.03em' }}>Mentions</div>
                                             <div style={{ fontWeight: 700, color: 'var(--chart-blue)', fontSize: '1rem' }}>{project.mentions}</div>
                                         </div>
                                         <div>
-                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', textTransform: 'uppercase', fontWeight: 600, letterSpacing: '0.03em' }}>Site Health</div>
+                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', fontWeight: 600, letterSpacing: '0.03em' }}>Site Health</div>
                                             <div style={{ fontWeight: 700, color: project.site_health > 80 ? 'var(--color-success)' : 'var(--color-warning)', fontSize: '1rem' }}>{project.site_health}%</div>
                                         </div>
                                         <div>
-                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', textTransform: 'uppercase', fontWeight: 600, letterSpacing: '0.03em' }}>Visibility</div>
+                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', fontWeight: 600, letterSpacing: '0.03em' }}>Visibility</div>
                                             <div style={{ fontWeight: 700, color: 'var(--chart-blue)', fontSize: '1rem' }}>{project.visibility}%</div>
-                                            <Sparkline data={[95, 96, 98, 97, 100, 100, 100]} color="#008B4B" width={60} height={16} />
+                                            <Sparkline data={[95, 96, 98, 97, 100, 100, 100]} color="var(--color-success)" width={60} height={16} />
                                         </div>
                                         <div>
-                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', textTransform: 'uppercase', fontWeight: 600, letterSpacing: '0.03em' }}>Traffic</div>
+                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', fontWeight: 600, letterSpacing: '0.03em' }}>Traffic</div>
                                             <div style={{ fontWeight: 600, color: 'var(--text-primary)', fontSize: '0.9rem' }}>{project.organic_traffic_text}</div>
                                         </div>
                                         <div>
-                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', textTransform: 'uppercase', fontWeight: 600, letterSpacing: '0.03em' }}>Backlinks</div>
+                                            <div style={{ fontSize: '0.7rem', color: 'var(--text-secondary)', marginBottom: '0.25rem', fontWeight: 600, letterSpacing: '0.03em' }}>Backlinks</div>
                                             <div style={{ display: 'flex', alignItems: 'baseline', gap: '4px' }}>
                                                 <span style={{ fontWeight: 700, color: 'var(--chart-blue)', fontSize: '1rem' }}>{project.backlinks}</span>
                                                 <span className="metric-change-up" style={{ fontSize: '0.7rem' }}>

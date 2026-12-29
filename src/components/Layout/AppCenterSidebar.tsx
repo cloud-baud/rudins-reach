@@ -7,9 +7,9 @@ const SidebarItem = ({ label, active = false, to }: { label: string, active?: bo
         <div style={{
             padding: '0.5rem 1.5rem',
             fontSize: '0.9rem',
-            color: active ? '#6366f1' : '#374151',
-            backgroundColor: active ? '#f5f3ff' : 'transparent',
-            borderLeft: active ? '3px solid #6366f1' : '3px solid transparent',
+            color: active ? 'var(--brand-indigo)' : 'var(--text-secondary)',
+            backgroundColor: active ? 'var(--brand-indigo-soft)' : 'transparent',
+            borderLeft: active ? '3px solid var(--brand-indigo)' : '3px solid transparent',
             cursor: 'pointer',
             fontWeight: active ? 500 : 400
         }}>
@@ -28,9 +28,7 @@ const SidebarSection = ({ title, isOpen, onToggle, children }: { title: string, 
                 padding: '0.25rem 1.5rem',
                 fontSize: '0.75rem',
                 fontWeight: 600,
-                color: '#9ca3af',
-                textTransform: 'uppercase',
-                cursor: 'pointer',
+                color: 'var(--text-tertiary)',                cursor: 'pointer',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between'
@@ -56,18 +54,18 @@ const SidebarSubItem = ({ label, category = 'apps' }: { label: string, category?
                 display: 'block',
                 padding: '0.4rem 1.5rem 0.4rem 2rem',
                 fontSize: '0.9rem',
-                color: isActive ? '#6366f1' : '#4b5563',
-                backgroundColor: isActive ? '#f5f3ff' : 'transparent',
-                borderLeft: isActive ? '3px solid #6366f1' : '3px solid transparent',
+                color: isActive ? 'var(--brand-indigo)' : 'var(--text-secondary)',
+                backgroundColor: isActive ? 'var(--brand-indigo-soft)' : 'transparent',
+                borderLeft: isActive ? '3px solid var(--brand-indigo)' : '3px solid transparent',
                 cursor: 'pointer',
                 textDecoration: 'none',
                 fontWeight: isActive ? 500 : 400
             }}
             onMouseEnter={(e) => {
-                if (!isActive) e.currentTarget.style.color = '#111827';
+                if (!isActive) e.currentTarget.style.color = 'var(--text-primary)';
             }}
             onMouseLeave={(e) => {
-                if (!isActive) e.currentTarget.style.color = '#4b5563';
+                if (!isActive) e.currentTarget.style.color = 'var(--text-secondary)';
             }}
         >
             {label}
@@ -87,11 +85,11 @@ const AppCenterSidebar = () => {
     };
 
     return (
-        <div className="secondary-sidebar" style={{ width: '240px', backgroundColor: '#ffffff', borderRight: '1px solid #e5e7eb', height: '100vh', overflowY: 'auto', display: 'flex', flexDirection: 'column', flexShrink: 0 }}>
+        <div className="secondary-sidebar" style={{ width: '240px', backgroundColor: 'var(--bg-white)', borderRight: '1px solid var(--border-light)', height: '100vh', overflowY: 'auto', display: 'flex', flexDirection: 'column', flexShrink: 0 }}>
             {/* Header */}
-            <div style={{ padding: '1rem', borderBottom: '1px solid #f3f4f6' }}>
-                <div style={{ fontSize: '0.75rem', color: '#6b7280', marginBottom: '0.25rem' }}>Store</div>
-                <div style={{ fontWeight: 600, color: '#1f2937', display: 'flex', alignItems: 'center', justifyContent: 'space-between', cursor: 'pointer' }}>
+            <div style={{ padding: '1rem', borderBottom: '1px solid var(--bg-input)' }}>
+                <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginBottom: '0.25rem' }}>Store</div>
+                <div style={{ fontWeight: 600, color: 'var(--text-primary)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', cursor: 'pointer' }}>
                     <span>App Center</span>
                     <ChevronDown size={14} />
                 </div>

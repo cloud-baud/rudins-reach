@@ -28,7 +28,7 @@ const AIDashboard = () => {
                             <div className="card-controls"><span>Global</span></div>
                         </div>
                         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', padding: '1.5rem' }}>
-                            <div style={{ fontSize: '3rem', fontWeight: 800, color: '#6366F1' }}>12%</div>
+                            <div style={{ fontSize: '3rem', fontWeight: 800, color: 'var(--brand-indigo)' }}>12%</div>
                             <div style={{ color: 'var(--text-secondary)', fontSize: '0.85rem' }}>Share of Voice</div>
                             <div style={{
                                 height: '6px',
@@ -41,7 +41,7 @@ const AIDashboard = () => {
                                 <div style={{
                                     height: '100%',
                                     width: '12%',
-                                    background: 'linear-gradient(90deg, #6366F1, #818CF8)',
+                                    background: 'linear-gradient(90deg, var(--brand-indigo), #818CF8)',
                                     borderRadius: '3px',
                                     transition: 'width 0.6s ease',
                                 }} />
@@ -96,7 +96,7 @@ const AIDashboard = () => {
                                             <span style={{
                                                 padding: '2px 8px',
                                                 borderRadius: '10px',
-                                                background: `${item.sourceColor}15`,
+                                                background: `color-mix(in srgb, ${item.sourceColor} 9%, transparent)`,
                                                 color: item.sourceColor,
                                                 fontWeight: 600,
                                                 fontSize: '0.75rem',

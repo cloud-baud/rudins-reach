@@ -2,6 +2,8 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import path from 'path'
 
+const core = (file: string) => path.resolve(__dirname, '../Synolic.Core/lib', file)
+
 export default defineConfig({
   plugins: [react()],
   appType: 'spa',
@@ -15,11 +17,13 @@ export default defineConfig({
     }
   },
   resolve: {
+    dedupe: ['react', 'react-dom', 'react-router-dom', 'lucide-react'],
     alias: {
       '@': path.resolve(__dirname, './src'),
-      '@synolic/base-shell': path.resolve(__dirname, '../Synolic.Core/packages/base-shell/src/BaseShell.jsx'),
-      'synolic.core/blueprints': path.resolve(__dirname, '../Synolic.Core/lib/blueprints.ts'),
-      'synolic.core/shell': path.resolve(__dirname, '../Synolic.Core/lib/shell.ts')
+      'synolic.core/typography.css': core('10-clients/web-app/src/styles/typography.css'),
+      'synolic.core/blueprints': core('blueprints.ts'),
+      'synolic.core/theme': core('theme.ts'),
+      'synolic.core/footer': core('footer.ts')
     }
   },
   build: {
